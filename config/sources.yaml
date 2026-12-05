@@ -1,0 +1,98 @@
+# Source settings. Edit this file to change what gets fetched — no code change needed.
+
+cache_dir: data/cache        # raw responses are saved here so a run can be reproduced
+
+http:
+  timeout_seconds: 30
+  max_retries: 3
+  backoff_seconds: 2
+
+# Only these roles are kept from company job boards (planning / supply chain roles
+# are where Stockly's buying signals show up). Empty list = keep every job.
+title_filter: &title_filter
+  - planner
+  - planning
+  - buyer
+  - purchasing
+  - procurement
+  - materials
+  - material
+  - supply chain
+  - inventory
+  - production control
+  - scheduler
+  - expedit
+  - logistics
+  - operations manager
+  - plant manager
+  - manufacturing engineer
+  - lean
+  - continuous improvement
+
+sources:
+
+  adzuna:
+    enabled: true
+    country: us
+    results_per_page: 50
+    max_pages: 1
+    max_days_old: 60
+    queries:
+      - material planner
+      - materials planner
+      - production planner
+      - buyer planner
+      - supply chain planner
+      - materials manager
+      - inventory control
+      - production control
+      - expeditor
+      - kanban
+      - MRP
+
+  greenhouse:
+    enabled: true
+    title_filter: *title_filter
+    # Company career boards. token = the name in boards.greenhouse.io/<token>
+    # Check each one with: python -m scripts.boards check
+    # Find more with:      python -m scripts.boards discover
+    boards:
+      - {token: stratolaunch, company: "Stratolaunch", domain: stratolaunch.com}
+      - {token: momsmeals, company: "Mom's Meals", domain: momsmeals.com}
+
+  lever:
+    enabled: true
+    title_filter: *title_filter
+    # token = the name in jobs.lever.co/<token>
+    boards:
+      - {token: acronaviation, company: "Acron Aviation", domain: acronaviation.com}
+
+  sec_edgar:
+    enabled: true
+    forms: ["10-K", "10-Q"]
+    lookback_days: 365
+    max_hits_per_query: 15
+    max_filings: 60
+    sic_range: [2000, 3999]   # SIC 2000-3999 = manufacturing (same as NAICS 31-33)
+    queries:
+      - '"material shortages"'
+      - '"supply shortages"'
+      - '"inventory reduction"'
+      - '"reduce inventory"'
+      - '"supplier delays"'
+      - '"expedite fees"'
+      - '"inventory turns"'
+    passage_terms:            # paragraphs with these words are kept from each filing
+      - shortage
+      - reduce inventory
+      - inventory reduction
+      - inventory turns
+      - working capital
+      - supplier delay
+      - supply chain disruption
+      - lead time
+      - safety stock
+      - expedit
+      - premium freight
+      - past due
+    max_passages: 40

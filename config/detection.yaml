@@ -1,0 +1,79 @@
+# Detection settings (keyword pass + LLM pass).
+
+# Sentences containing these are company boilerplate, not business pain. They are skipped.
+boilerplate_markers:
+  - equal opportunity
+  - equal employment
+  - reasonable accommodation
+  - without regard to
+  - 401(k)
+  - dental
+  - paid time off
+  - background check
+  - e-verify
+  - pay range
+  - salary range
+  - pay transparency
+
+# SEC filings only: a sentence with one of these words is a possible risk ("could result in..."),
+# not a real pain - unless it also has a "realized" phrase ("have had", "has been"...).
+hypothetical_markers: [could, may, might, would, potential, potentially, if we]
+realized_markers: [have had, has had, and may continue, has been, have been, resulted in, has resulted]
+
+llm:
+  enabled: true
+  provider: gemini               # gemini | groq | anthropic | openai  (LLM_PROVIDER in .env overrides this)
+  providers:
+    gemini:                      # FREE tier in Google AI Studio, no card needed
+      key_env: GEMINI_API_KEY
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai
+      model: gemini-3.5-flash-lite
+      price_per_million: {input: 0, output: 0}
+      workers: 1                 # free tier allows only a few calls per minute
+      min_seconds_between_calls: 7
+    groq:                        # FREE tier, no card needed
+      key_env: GROQ_API_KEY
+      base_url: https://api.groq.com/openai/v1
+      model: llama-3.3-70b-versatile
+      price_per_million: {input: 0, output: 0}
+      workers: 1
+      min_seconds_between_calls: 10
+    anthropic:                   # paid
+      key_env: ANTHROPIC_API_KEY
+      model: claude-haiku-5-5
+      price_per_million: {input: 1.00, output: 5.00}   # CHECK current price
+      workers: 4
+      min_seconds_between_calls: 0
+    openai:                      # paid
+      key_env: OPENAI_API_KEY
+      base_url: https://api.openai.com/v1
+      model: gpt-4o-mini
+      price_per_million: {input: 0.15, output: 0.60}   # CHECK current price
+      workers: 4
+      min_seconds_between_calls: 0
+  max_docs: 200                  # cost guard: max documents sent to the LLM per run
+  max_chars_per_doc: 6000        # long text is cut to this size
+  max_output_tokens: 800
+  min_confidence: 0.6            # LLM matches below this are dropped (precision over recall)
+  # Only documents that mention one of these words go to the LLM (saves cost).
+  trigger_terms:
+    - shortage
+    - short parts
+    - hot list
+    - inventory
+    - supplier
+    - vendor
+    - expedit
+    - freight
+    - schedule
+    - planner
+    - planning
+    - MRP
+    - lead time
+    - replenish
+    - kanban
+    - two-bin
+    - working capital
+    - turns
+    - past due
+    - on-time delivery

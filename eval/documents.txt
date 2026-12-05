@@ -1,0 +1,617 @@
+SIGNAL IDS (copy these exact ids into labels.csv, separated by ;)
+  material_shortages_disrupt_production    Material shortages disrupt production
+  excess_and_shortages_coexist             Excess inventory and shortages coexist
+  safety_stock_lead_time_review            Safety stock and lead times reviewed periodically
+  supplier_delays_manual_investigation     Supplier delays require manual order-impact investigation
+  pfep_kanban_implementation               PFEP or Kanban implementation
+  inventory_reduction_mandate              Inventory reduction mandate without service compromise
+  manual_daily_shortage_reports            Manual daily shortage reports
+  emergency_purchases_expediting           Emergency purchases / expediting
+  confirmed_vs_requested_dates             Confirmed dates differ from requested dates
+  frequent_schedule_revisions              Frequent production schedule revisions
+  increasing_product_variety               Increasing product variety
+  difficulty_hiring_planners               Difficulty hiring experienced planners
+  knowledge_concentrated                   Knowledge concentrated in a few employees
+  erp_modernization                        ERP modernization
+  corporate_ai_initiative                  Corporate AI initiative
+
+DIRECT = the text names the signal itself.  INDIRECT = the work described implies it.
+Label only what the text shows. Leave both empty if there is no signal.
+
+====================================================================================================
+#1  Insight Global  |  Purchase Order Expeditor  |  job_posting
+https://www.adzuna.com/land/ad/5928817586?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=4ABB0F3EB91D770791150D29611A90FF245F7131
+----------------------------------------------------------------------------------------------------
+  1. Job Description The Purchasing Order Expeditor is responsible for ensuring the timely and accurate execution of purchase orders for raw materials, packaging components, and finished goods used in the manufacturing of our client's products.
+  2. This role serves as the day-to-day liaison between suppliers, contract manufacturers, and internal stakeholders to track purchase orders, resolve issues, mitigate delays, and maintain continuity of supply.
+  3. The Purchasing Order Expeditor plays a critical role …
+
+====================================================================================================
+#2  TOFUTTI BRANDS INC  |  10-K filed 2026-04-13  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/730349/000149315226016366/form10-k.htm
+----------------------------------------------------------------------------------------------------
+  1. may not be able to achieve and maintain profitable operations in the future.
+  2. We may not have sufficient working capital to fund our operations
+  3. and $358,000, respectively.
+  4. At December 27, 2025, we had $347,000 in cash and our working capital was $2,126,000 as compared to $462,000
+  5. in cash and $2,893,000 of working capital at December 28, 2024.
+  6. The lack of sufficient working capital in the past has negatively impacted
+  7. to generate free cash flows from our business, we may not have sufficient working capital to fund our operations and will be required
+  8. shortages, natural disasters, fires or explosions, terrorism, or health pandemics, could damage or disrupt our operations or our suppliers’,
+  9. outstanding longer than the contractual payment terms are considered past due.
+ 10. We determine whether an allowance is necessary by considering
+ 11. a number of factors, including the length of time trade accounts receivable are past due, our previous loss history, the customer’s
+ 12. lack of sufficient working capital, dependence on a few key distributors for a significant portion of our sales, dependence on several
+ 13. may not be able to maintain profitability in the future and may not have sufficient working capital to fund our operations in the future.
+ 14. as of December 27, 2025, from $462,000 as of December 28, 2024 and our working capital decreased to $2,126,000 as of December 27, 2025
+ 15. from $2,893,000 as of December 28, 2024.
+ 16. The lack of sufficient working capital in the future could negatively impact our ability to
+ 17. cash flows from our business, we may not have sufficient working capital to fund our operations and will be required to obtain additional
+ 18. December 27, 2025, we had approximately $347,000 in cash, and our working capital was $2,126,000 as compared to $462,000 and $2,893,000
+ 19. longer than the contractual payment terms are considered past due.
+ 20. The Company determines its allowance by considering a number of factors,
+ 21. including the length of time trade accounts receivable are past due, the Company’s previous loss history, the customer’s
+ 22. the bad debt expense.
+ 23. The Company does not accrue interest on accounts receivable past due.
+ 24. The allowance for current expected credit
+ 25. generally subject to a specific budget.
+ 26. The Audit Committee has delegated the pre-approval authority to its chairperson when expedition
+
+====================================================================================================
+#3  Eurofins USA PSS Insourcing Solutions  |  Materials Management Technician  |  job_posting
+https://www.adzuna.com/land/ad/5990361309?se=vJYQvJfw8RGNIZAeNCbnyQ&utm_medium=api&utm_source=bba22358&v=049A8B323E6205F30F1BCC3E244E6C424CEAA49A
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description Company Description
+  2. Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable.
+  3. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients ar…
+
+====================================================================================================
+#4  Electrolux Group  |  North American Materials Planner  |  job_posting
+https://www.adzuna.com/land/ad/5968167346?se=5mJQuJfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=5584FD1089BFB007182C1A8300F67EB178569C30
+----------------------------------------------------------------------------------------------------
+  1. The North American Materials Planner leads supply chain and inventory planning to support product availability, service, and operational efficiency.
+  2. The role develops inventory strategies, prepares S&OP and budgeting reports, analyzes planning data, improves processes and systems, maintains master data integrity, and partners with manufacturing, sourcing, logistics, and product teams.
+  3. Lead supply planning, order management, inventory management, and new product introduction activities.
+
+====================================================================================================
+#5  Marathon Electric  |  MRP Buyer  |  job_posting
+https://www.adzuna.com/details/5930748718?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Purchase materials, components, supplies, tooling, and services according to production requirements and company policies.
+  2. Review material requirements, purchase requisitions, forecasts, inventory levels, and production schedules.
+  3. Create, issue, and maintain purchase orders in ERP or purchasing systems.
+  4. Confirm supplier pricing, lead times, quantities, delivery dates, payment terms, and other commercial conditions.
+  5. Monitor open purchase orders and follow up with suppliers regarding delivery sta…
+
+====================================================================================================
+#6  V-Soft Consulting Group, Inc  |  Supply Chain Planner II  |  job_posting
+https://www.adzuna.com/details/5960713207?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Supply Chain Planner II Primary Location : Mississauga V-Soft Consulting is currently hiring for a Supply Chain Planner II for our premier client in Mississauga Education and Experience Bachelor's degree in business, economics with knowledge in supply chain management, Operations, Industrial Engineering, Business Analytics or a related discipline.
+  2. 35 years of relevant experience in component supply planning, material planning, supply-demand planning, procurement planning or shortage management.…
+
+====================================================================================================
+#7  Flowserve Corporation  |  Production Controller  |  job_posting
+https://www.adzuna.com/land/ad/5953044231?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=BC50682F007A9E7C8F8C1898AF9555F0CB5513BA
+----------------------------------------------------------------------------------------------------
+  1. Company Overview: Flowserve is a global manufacturer of pumps, valves, seals, and aftermarket services, delivering comprehensive flow control solutions that support essential industries such as energy, clean water, and pharmaceuticals.
+  2. If you're looking for a culture built on ingenuity, innovation, and excellence, Flowserve offers the opportunity to put your experience in motion.
+  3. Whether you're an individual contributor or a people leader, you'll find meaningful opportunities for professional g…
+
+====================================================================================================
+#8  L3Harris  |  Specialist, Production Control- Weekend  |  job_posting
+https://www.adzuna.com/land/ad/5980751296?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=9B37F5EE58B428C131295014422802367A6AF9BE
+----------------------------------------------------------------------------------------------------
+  1. L3Harris is dedicated to recruiting and developing high-performing talent who are passionate about what they do.
+  2. Our employees are unified in a shared dedication to our customers' mission and quest for professional growth.
+  3. L3Harris provides an inclusive, engaging environment designed to empower employees and promote work-life success.
+  4. Fundamental to our culture is an unwavering focus on values, dedication to our communities, and commitment to excellence in everything we do.
+  5. L3Harris is the Trus…
+
+====================================================================================================
+#9  Abbott  |  Material Handler  |  job_posting
+https://www.adzuna.com/land/ad/5990513559?se=VpPRvpfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=932F05CDAE5333E5922658D33DCD4858C1296E5D
+----------------------------------------------------------------------------------------------------
+  1. Abbott is a global healthcare leader that helps people live more fully at all stages of life.
+  2. Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines.
+  3. Our 122,000 colleagues serve people in more than 160 countries.
+  4. Job Title Material Handler About Abbott Abbott is a global healthcare leader, creating breakthrough science to improve people's health.
+
+====================================================================================================
+#10  Fluor  |  Manager, Material Management  |  job_posting
+https://www.adzuna.com/land/ad/5988106151?se=vJYQvJfw8RGNIZAeNCbnyQ&utm_medium=api&utm_source=bba22358&v=3F89CDAFF2DDDE37F8C2EDF79047E7474D2F86CA
+----------------------------------------------------------------------------------------------------
+  1. At Fluor, we are proud to design and build projects and careers.
+  2. We are committed to fostering a welcoming and collaborative work environment that encourages big-picture thinking, brings out the best in our employees, and helps us develop innovative solutions that contribute to building a better world together.
+  3. If this sounds like a culture you would like to work in, you're invited to apply for this role.
+  4. Job Description This position serves as a Project Purchasing Manager on small- to medium-s…
+
+====================================================================================================
+#11  Aluminum Product Manufacturer, Fabricator and Finisher  |  Inventory Control Specialist  |  job_posting
+https://www.adzuna.com/land/ad/5966993546?se=wC-0vJfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=29594757ACDB160E17959E3B0ECF2B6C38C77555
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description General Summary: The Inventory Control Specialist is responsible for ensuring accurate and efficient inventory management within a manufacturing/plant environment.
+  2. This role supports production by maintaining optimal raw material, work-in-progress (WIP), and finished goods inventory levels.
+  3. The Inventory Planner works closely with production, purchasing, and warehouse teams to prevent shortages, reduce excess inventory, and keep operations running smoothly.
+
+====================================================================================================
+#12  PDS Defense  |  Material Expeditor  |  job_posting
+https://www.adzuna.com/land/ad/5986289225?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=EA144FBC4BBC0EDFB79E8807F07CF8C82908FA76
+----------------------------------------------------------------------------------------------------
+  1. Light Industrial/Manufacturing Material Expeditor Troy, AL Posted: 11/25/2026 Job Description Job ID: 227419 Job Category: Light Industrial/Manufacturing Position Type: Associate - W2 Duration: 61 Shift: 1 Material Expeditor Location: Troy, AL Job ID: 227419 Shift: 1st Shift (5/40 Schedule) Position Summary PDS Defense, Inc. is seeking an experienced Material Expeditor to support production operations in Troy, AL.
+  2. This role is responsible for expediting, routing, and tracking materials and part…
+
+====================================================================================================
+#13  BIOGEN INC.  |  10-Q filed 2026-04-29  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/875045/000087504526000045/biib-20260331.htm
+----------------------------------------------------------------------------------------------------
+  1. our belief that our existing funds, when combined with cash generated from operations and our access to additional financing resources, if needed, are sufficient to satisfy our operating, working capital, strategic alliance, milestone payment, capital expenditure and debt service requirements for the foreseeable future.
+  2. In addition to the impact of competition, pricing actions and other measures being taken worldwide designed to reduce healthcare costs and limit the overall level of government expenditures, our sales and operations could also be affected by other risks of doing business internationally, including the impact of public health epidemics on employees, the global economy and the delivery of healthcare treatments, geopolitical events, tariffs, supply chain disruptions, foreign currency exchange fluctuations, changes in intellectual property legal protections and changes in trade regulations and procedures.
+  3. material shortages and other supply chain disruptions could result in product shortages or other difficulties and delays or increased costs in manufacturing or distributing our products.
+  4. Economic conditions remain uncertain as markets continue to be impacted in part by continued inflationary pressures, higher interest rates, extreme weather events, global supply chain uncertainties and risks associated with geopolitical conflicts.
+  5. Global supply chain disruptions, such as strikes, work stoppages, port congestion, port closures, trade restrictions, capacity constraints and other logistical problems, may affect our ability to do business.
+  6. We believe that our existing funds, when combined with cash generated from operations and our access to additional financing resources, if needed, are sufficient to satisfy our operating, working capital, strategic alliance, milestone payment, capital expenditure and debt service requirements for the foreseeable future.
+  7. In addition, we may choose to opportunistically return cash to shareholders and pursue other business initiatives, including acquisition and licensing activities.
+  8. We may also seek additional funding through a combination of new collaborative agreements, strategic alliances and additional equity and debt financings or from other sources should we identify a significant new opportunity.
+  9. Working capital is defined as current assets less current liabilities.
+ 10. Our working capital was $6.2 billion and $5.6 billion as of March 31, 2026 and December 31, 2025, respectively.
+ 11. The change in working capital reflects an increase in total current assets of approximately $216.3 million and a decrease in total current liabilities of approximately $350.5 million.
+ 12. The changes in total current assets and total current liabilities were primarily driven by the following:
+ 13. In August 2024 we entered into a $1.5 billion, five-year senior unsecured revolving credit facility under which we are permitted to draw funds for working capital and general corporate purposes.
+ 14. The terms of the revolving credit facility include a financial covenant that requires us not to exceed a maximum consolidated leverage ratio.
+ 15. This revolving credit facility replaced the revolving credit facility that we entered into in January 2020.
+ 16. As of March 31, 2026 and December 31, 2025, we had no outstanding borrowings and were in compliance with all covenants under this facility.
+ 17. candidates depends on the uninterrupted and efficient operation of these facilities, which could be adversely affected by equipment failures, labor or raw material shortages, geopolitical instability, public health epidemics, natural disasters, adverse weather events, power failures, cyber-attacks and many other factors.
+ 18. Any adverse developments affecting our manufacturing operations or the operations of our third-party suppliers and manufacturers may result in shipment delays, inventory shortages, lot failures, product withdrawals or recalls or other interruptions in the commercial supply of our products.
+ 19. Furthermore, factors such as geopolitical instability, public health epidemics, natural disasters, adverse weather events, labor or raw material shortages, imposition of tariffs or trade restrictions, power failures, cyber-attacks and other supply chain disruptions could result in difficulties and delays in manufacturing our products, which could have an adverse impact on our results of operations or result in product shortages.
+ 20. We may also have to take inventory write-offs and incur other charges and expense for products that fail to meet specifications, undertake costly remediation efforts or seek more costly manufacturing alternatives.
+ 21. Such developments could increase our manufacturing costs, cause us to lose revenue or market share as patients and physicians turn to competing therapeutics, diminish our profitability or damage our reputation.
+ 22. increased cost of goods due to factors such as inflation and supply chain disruptions;
+ 23. We may seek access to the capital and credit markets to supplement our existing funds and cash generated from operations for working capital, capital expenditure, debt refinancing, debt service requirements and other business initiatives.
+ 24. The capital and credit markets are experiencing, and have in the past experienced, extreme volatility and disruption, which leads to uncertainty and liquidity issues for both borrowers and investors.
+ 25. In the event of adverse market conditions, we may be unable to obtain capital or credit market financing on favorable terms which could significantly increase our financing costs.
+ 26. Changes in credit ratings issued by nationally recognized credit rating agencies could also adversely affect our cost of financing and the market price of our securities.
+
+====================================================================================================
+#14  Akralos  |  Supply Chain Planner  |  job_posting
+https://www.adzuna.com/details/5987658153?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Build Your Career with Akralos Join a team where your expertise drives results.
+  2. Akralos is a North American animal nutrition company built on the combined strengths of Alltech and ADM—two global leaders united by their people, proven products, and shared commitment to excellence.
+  3. At Akralos, our people are at the heart of what we do.
+  4. From nutritionists and mill operators to sales professionals and support teams, every role plays an important part in our mission: partnering with customers to del…
+
+====================================================================================================
+#15  The Arc Ontario  |  Production Controller  |  job_posting
+https://www.adzuna.com/details/5972256311?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. The Arc Ontario Production Controller Salary: $19.29 - $20.54 Position Overview Join The Arc Ontario as a Production Controller and play a key role in leading our bottling line operations.
+  2. In this position, you will guide and support team members while ensuring production runs smoothly, safely, and efficiently.
+  3. This role focuses on direct supervision of the bottling line, providing training, direction, and positive leadership to staff so that assigned contracts are completed on time with a stro…
+
+====================================================================================================
+#16  Compass Group, North America  |  FOOD EXPEDITOR (ON CALL)  |  job_posting
+https://www.adzuna.com/land/ad/5964521158?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=5DAC348A9FDA056BAF474EFBDF84A8BD2073C42C
+----------------------------------------------------------------------------------------------------
+  1. Culinaire Culinaire We have an opening for on call FOOD EXPEDITOR/BUSSER positions.
+  2. Location: American Swedish Institute - 2600 Park Avenue, Minneapolis, MN 55407. _Note: online applications accepted only._ Schedule : On call;
+  3. Tuesday through Sunday, hours may vary.
+  4. More details upon interview.
+  5. Requirement: Previous food expeditor experience is required.
+  6. Perks: Free parking!
+  7. Work shirt and shoes provided!
+  8. Free museum admission Fixed Pay Rate: $18.00 per hour.
+  9. We Make Applyin…
+
+====================================================================================================
+#17  Leidos  |  Production Control Scheduler III  |  job_posting
+https://www.adzuna.com/land/ad/5972924384?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=3577CD3B687141F7AE7ECBC0480873C71593E2D6
+----------------------------------------------------------------------------------------------------
+  1. Description Looking for an opportunity to make an impact?
+  2. At Leidos, we deliver innovative solutions through the efforts of our diverse and talented people who are dedicated to our customers' success.
+  3. We empower our teams, contribute to our communities, and operate sustainable.
+  4. Everything we do is built on a commitment to do the right thing for our customers, our people, and our community.
+  5. Our Mission, Vision, and Values guide the way we do business.
+  6. Your greatest work is ahead Leidos' Defense …
+
+====================================================================================================
+#18  BC Forward  |  Technology Management | Level 4 (USD)  |  job_posting
+https://www.adzuna.com/land/ad/5989740506?se=VpPRvpfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=1EA7FC149271998587B712FDD2B99076000D75AB
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description Job Title: Technology Management | Level 4 (USD)
+  2. Location: 1 New York Plaza, New York, NY 10004
+  3. Duration: Contract - 12 months
+  4. Pay Range: $89.43/hr (W2)
+  5. TSR is a trusted staffing and workforce solutions partner with more than 50 years of experience delivery highly qualified talent to support clients' most critical business and technology initiatives.
+  6. Through a disciplined approach to sourcing, candidate vetting, and d…
+
+====================================================================================================
+#19  Catalent  |  Buyer/Planner  |  job_posting
+https://www.adzuna.com/details/5974687375?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Buyer/Planner Catalent’s Chelsea, Massachusetts site—often referred to as the Boston location—is a global Center of Excellence for spray dry dispersion (SDD) and dry powder inhaler (DPI) capsule manufacturing and packaging, supporting inhalation drug products from clinical development through commercial launch.
+  2. Located at 190 Everett Avenue, the approximately 96,000‑square‑foot GMP facility features ISO 8 production suites, high‑potency containment capabilities, and advanced spray drying equipm…
+
+====================================================================================================
+#20  Omterra  |  Quality Expeditor  |  job_posting
+https://www.adzuna.com/land/ad/5989663971?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=0AF76125B86A64B94C23B10AF2EDD3D7D575E405
+----------------------------------------------------------------------------------------------------
+  1. Company: Siemens Energy, Inc.
+  2. Organization: Gas Services Business Unit: Central Full / Part time: Full-time Experience Level: Professional / Experienced A Snapshot of Your Day \ As Quality Expeditor, you will perform a variety of duties within the Quality Department with minimal supervision.
+  3. You will follow the processing and assist in scheduling within Quality of gas repaired parts as they come into the Omterra facility for repair to customer requirements.
+  4. You will document and record critical…
+
+====================================================================================================
+#21  Stereotaxis, Inc.  |  10-Q filed 2026-05-13  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/1289340/000149315226022697/form10-q.htm
+----------------------------------------------------------------------------------------------------
+  1. difficulties with periodic worldwide supply chain disruptions, including shortages and inflationary pressures, tariffs and other trade
+  2. shortages as companies seek alternative sources of supply and adjust their logistics and transportation routes.
+  3. As a result of these
+  4. challenges in sourcing supplies, such as catheters, needed to perform procedures.
+  5. Such shortages have, and may continue to, put pressure
+  6. of common stock this at-the-market offering program for working capital, research and development and other general corporate purposes,
+  7. highly technical, and our prior experience in this field is dated.
+  8. The process can be subject to periodic worldwide supply chain disruptions,
+  9. including labor shortages and inflationary pressures, tariffs or other trade restrictions, and logistics delays which make it difficult
+ 10. of March 31, 2026, we had $14.6 million of cash and cash equivalents.
+ 11. We had working capital of $12.9 million as of March 31, 2026, compared
+
+====================================================================================================
+#22  Peregrine Team  |  Supply Chain Planner – Pharma  |  job_posting
+https://www.adzuna.com/details/5936339613?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Peregrine Team is seeking a Supply Chain Planner to support forecasting, production planning, and inventory management for pharmaceutical operations.
+  2. This role plays a critical part in ensuring product availability and supply chain efficiency.
+  3. Key Responsibilities Develop and manage production and inventory plans Analyze demand forecasts and adjust supply strategies Coordinate with manufacturing, procurement, and logistics teams Monitor inventory levels and recommend adjustments Identify risks …
+
+====================================================================================================
+#23  Texas Roadhouse  |  Expeditor  |  job_posting
+https://www.adzuna.com/details/5970281493?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. At Bubba’s 33, you’ll take pride in scratch-made food for all, friendly service, and giving back to the community.
+  2. Experience a dynamic work environment, great benefits, and opportunities for advancement.
+  3. Are you ready to be a Roadie?
+  4. Bubba’s 33, part of the Texas Roadhouse brand family, is looking for an Expeditor who has an eye for detail and knows quality food when they see it.
+  5. As an Expeditor your responsibilities would include Complies with all portion sizes, quality standards, department …
+
+====================================================================================================
+#24  CACI  |  Material Planner  |  job_posting
+https://www.adzuna.com/land/ad/5987285165?se=5mJQuJfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=F0918AFB4679031A13FFD166401473EB98C71226
+----------------------------------------------------------------------------------------------------
+  1. Job Title: Material Planner Job Category: Logistics Time Type: Full time Minimum Clearance Required to Start: None Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Continental US * * * The Opportunity: CACI is seeking a Material Planner to join our Supply Chain team in Sterling, VA.
+  2. In this role, you will support the development, prototyping, and low-rate initial production (LRIP) of advanced defense technologies, with a primary focus on Counter-Unmanned Systems (…
+
+====================================================================================================
+#25  Baker Hughes  |  Services Experienced Professional - ARMO Production Control  |  job_posting
+https://www.adzuna.com/land/ad/5986273240?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=8156A8DB29DE884E77CC31C9DE134BC050E0CD31
+----------------------------------------------------------------------------------------------------
+  1. Do you enjoy working in a fast-paced operations and procurement support environment?
+  2. Are you looking for an opportunity to coordinate vendor services, manage sourcing activities, and support critical business processes?
+  3. Partner with the best As a Services Experienced Professional, you will play a key role in supporting repair processing activities, vendor coordination, and procurement operations.
+  4. You will utilize enterprise systems such as SAP, Ariba, MAPS, and DMS to manage transactions, suppo…
+
+====================================================================================================
+#26  The Ritedose Corporation  |  Buyer Planner  |  job_posting
+https://www.adzuna.com/details/5940159275?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Description The Buyer/Planner manages activities associated with (1) procurement, (2) planning, (3) scheduling, and (4) disposition of non-commercial/development parts, to ensure that actual production activities meet scheduled requirements.
+  2. Coordinates the procurement of all raw materials, product components, labels, packaging materials and supplies to support efficient production processes.
+  3. Ensures that production schedules for these projects optimize plant asset utilization, plant labor and …
+
+====================================================================================================
+#27  NYC Health  |  Regional Director, Materials Management (Director Procurement Systems and Operations)  |  job_posting
+https://www.adzuna.com/land/ad/5983861935?se=vJYQvJfw8RGNIZAeNCbnyQ&utm_medium=api&utm_source=bba22358&v=B493F6C3E4A0937CCA8C9EEC2383196B5B62FEDA
+----------------------------------------------------------------------------------------------------
+  1. NYC Health Hospitals is the largest public health care system in the United States.
+  2. We provide essential outpatient, inpatient and home-based services to more than one million New Yorkers every year across the city’s five boroughs.
+  3. Our large health system consists of ambulatory centers, acute care centers, post-acute care/long-term care, rehabilitation programs, Home Care, and Correctional Health Services.
+  4. Our diverse workforce is uniquely focused on empowering New Yorkers.
+  5. At NYC Health Hosp…
+
+====================================================================================================
+#28  Recaro Aircraft Seating Americas, Inc.  |  MRP Controller II (Hiring Immediately)  |  job_posting
+https://www.adzuna.com/land/ad/5987397376?se=QFVrv5fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=B24EC4ED4F27F4017EF07B3BDFC6E17728DC36FF
+----------------------------------------------------------------------------------------------------
+  1. Description: Position Summary: Responsible for executing purchase orders for all serial production parts in accordance with MRP requirements, lead times, and master production schedule.
+  2. Responsible for managing supplier delivery dates and adjusting for changes in the master production schedule or mitigation/expediting due to supplier delays or part nonconformity.
+  3. Responsible for inventory management to assure part availability while maintaining minimal inventory levels.
+  4. Essential Duties and Res…
+
+====================================================================================================
+#29  Joey B's Food & Drink  |  Expeditor  |  job_posting
+https://www.adzuna.com/land/ad/5971918639?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=122257311C30BA9DBE5D6BBB1D2DA480E22358AE
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description The Expeditor is responsible for coordinating and organizing orders from the kitchen to ensure timely, accurate, and visually perfect dishes are delivered to guests.
+  2. You’ll be the gatekeeper of quality, speed, and presentation — a calm and focused presence in a fast-paced environment.
+  3. Key Responsibilities:
+  4. Communicate clearly and efficiently between kitchen staff and front-of-house team
+  5. Ensure food orders are complete, plated correctly, and meet…
+
+====================================================================================================
+#30  Akaasa Technologies  |  Scrum Master  |  job_posting
+https://www.adzuna.com/details/5983867755?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. This client is picky!
+  2. A few things they must see in the resumes or else they will pass on your consultant: -Longevity in their projects!
+  3. Do not submit candidates who job-hop every year.
+  4. -Make sure they have strong Kanban experience!
+  5. -This is client facing, so 10/10 communication skills please!
+  6. POSITION Scrum Master REQUIRED SKILLS 5 years of experience as a Scrum Master or in a similar role with Agile methodologies.
+  7. Proficient with PM tools like Azure DevOps.
+  8. Exposure to Scaled Agile (SAFe) is …
+
+====================================================================================================
+#31  Lee Spring Company  |  Production Controller  |  job_posting
+https://www.adzuna.com/details/5970269057?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Description Production Controller Production / Operations — Lee Spring, New York Facility About Lee Spring Lee Spring manufactures and distributes mechanical springs, wire forms, stampings and fourslide parts worldwide.
+  2. We offer an extensive product line of more than 25,000 inventoried products in a variety of materials, available in stock and ready to ship today.
+  3. We also manufacture springs made to customer specifications — from short-run prototypes to long-run production.
+  4. Lee Spring is the pr…
+
+====================================================================================================
+#32  Beer Barrel Pizza & Grill  |  Expeditor  |  job_posting
+https://www.adzuna.com/details/5959648192?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Overview: Beer Barrel Pizza & Grill is seeking motivated and reliable candidates to join our team!
+  2. Expos will assist with food preparation, tray setup, plate presentation, food running , and kitchen cleaning and sanitation.
+  3. Expeditors are required to communicate effectively and work in a fast-paced environment.
+  4. Expeditors play a major role in food order accuracy and quality, ensuring that our guests have the best experience possible .
+  5. Responsibilities: Communicate Effectively with the BOH and F…
+
+====================================================================================================
+#33  Stratolaunch  |  Aircraft Maintenance Expeditor  |  job_posting
+https://job-boards.greenhouse.io/stratolaunch/jobs/5449503008
+----------------------------------------------------------------------------------------------------
+  1. Stratolaunch accelerates the development of next-generation aerospace and defense technologies through reusable hypersonic flight testing.
+  2. Our autonomous, air-launched Talon-A vehicles provide access to operationally realistic flight environments at speeds exceeding Mach 5, delivering critical data that helps customers validate system performance and advance technologies toward deployment.
+  3. Our team brings together expertise in engineering, manufacturing, and flight operations to solve complex challenges and advance capabilities essential to national security.
+  4. Stratolaunch is seeking a hands-on a Maintenance Expeditor to help the aircraft maintenance team in the efficient execution of the work scope performed to the aircraft; maintenance, preventive maintenance, inspections, and alterations.
+  5. This role demands a highly organized and proactive contributor with attention to detail, a commitment to support the maintenance team, and support our growing aerospace maintenance and flight-test operations.
+  6. This role will support maintenance personnel in the achievement of shared team and company goals, with demonstrated professionalism, integrity, and credibility.
+  7. ESSENTIAL RESPONSIBILITIES
+  8. The Expeditor is responsible for coordinating the parts, materials, tooling, equipment, maintenance kits, and work instructions required to support aircraft maintenance operations
+  9. Work with Maintenance Planning, Maintenance Control, Materials, Procurement, Quality, Crew and Mechanics to ensure maintenance teams have the required, documentation and kitted parts available when needed.
+ 10. Coordinate with Maintenance control on availability of current and applicable maintenance work instructions, task cards, engineering instructions, drawings, and technical documentation.
+ 11. Support preparation and organization of maintenance work packages.
+ 12. Review upcoming maintenance requirements and identify required parts, materials, consumables, and supplies.
+ 13. Track parts from request through procurement, receiving, inspection, availability, and delivery to the maintenance team.
+ 14. Monitor shortages, backorders, delayed shipments, and other material constraints.
+ 15. Coordinate with Materials, Procurement, suppliers, and internal stakeholders to expedite critical requirements.
+ 16. Support the preparation and staging of maintenance kits.
+ 17. Verify kits contain the required parts, quantities, consumables, tooling requirements, and applicable documentation.
+ 18. Track kit status and communicate incomplete or delayed kits.
+ 19. Coordinate delivery of completed kits to the appropriate aircraft or maintenance work area.
+ 20. Maintain visibility of priority and long-lead material requirements.
+ 21. Escalate material issues that could affect maintenance or flight-test schedules.
+ 22. Support urgent/AOG material requirements when necessary.
+ 23. Verify parts and materials are available prior to scheduled maintenance activities.
+ 24. Coordinate with Tool Control, Maintenance, Quality, and other support organizations to resolve tooling issues.
+ 25. Maintain flexibility and be able to adjust to the changing needs of the program and/or company which could be but not limited to OT when needed, flexible work schedule etc.
+ 26. Demonstrate honesty, responsibility, integrity, and fulfillment of commitments
+ 27. High school diploma or equivalent.
+ 28. 2+ years of experience in aviation, aerospace, aircraft maintenance, materials, logistics, supply chain, manufacturing, or a related technical environment.
+ 29. Strong organizational and follow-up skills with the ability to manage multiple priorities.
+ 30. Ability to read and understand technical documentation, work instructions, drawings, and parts information.
+ 31. Strong verbal and written communication skills.
+ 32. Proficiency with Microsoft Office, particularly Excel and Outlook.
+ 33. Ability to work effectively in a fast-paced environment with changing priorities.
+ 34. Ability to identify problems, establish priorities, and drive issues toward resolution.
+ 35. Ability to work effectively with mechanics, engineers, supervisors, suppliers, and leadership.
+ 36. The ideal candidate is a strong communicator and problem solver who can manage multiple priorities, identify potential delays early, and aggressively follow issues through to resolution.
+ 37. Proficient knowledge of MS Office (Word, Excel, and PowerPoint)
+ 38. Must be willing to work a flexible work schedule
+ 39. EDUCATION & EXPERIENCE
+ 40. Aircraft maintenance, flight-test, or production experience.
+ 41. Familiarity with aircraft parts, tooling, consumables, and maintenance processes.
+ 42. Experience with maintenance kitting, inventory systems and work-package preparation.
+ 43. Familiarity with aircraft configuration control and controlled technical documentation.
+ 44. Aviation or aerospace maintenance experience preferred.
+ 45. Special remarks regarding work environment, if applicable
+ 46. This position is located in Mojave, CA.
+ 47. Shop, hangar, and flight-line work includes desert heat and cold, wind, dust, noise, exhaust, fuels, oils, and moving equipment.
+ 48. Must stand and walk for extended periods; bend, kneel, crouch, climb, reach, and work in restricted spaces; use tools and move items up to 50 pounds with lifting aids or team assistance as appropriate, with or without reasonable accommodation.
+ 49. Must use required PPE, communicate around operating equipment, and recognize gauges, indicators, markings, and hazards, with or without reasonable accommodation.
+ 50. $24.91-$31.41: 1-2 years relevant experience
+ 51. $28.46-$37.75: 2+ years relevant experience
+ 52. Base salary and leveling are established on a case-by-case basis.
+ 53. We consider several factors to ensure a competitive offer, including your location, educational background, and a comprehensive assessment of the skills and experience demonstrated during your interviews.
+ 54. medical, dental, vision, prescription drugs
+ 55. Paid Maternity and Parental Leave
+ 56. 50% company match per contributed dollar into 401(k) savings plan, up to $11,500
+ 57. Tuition reimbursement
+ 58. This position may involve the operation of company vehicles as part of assigned duties.
+ 59. Mojave Air & Spaceport is located just outside of Lancaster/Palmdale and is only 95 miles north of Los Angeles.
+ 60. The area offers both affordability and central access to a variety of California's best attractions and landmarks.
+ 61. Not much for the outdoors and prefer the city life?
+ 62. You’re within a half day’s drive or less of Los Angeles, San Diego, Las Vegas, and San Francisco where you can find a variety of live entertainment, museums, tours, and historical sight-seeing.
+ 63. Theme parks are in abundance, with Six Flags Magic Mountain, Disneyland, and Knotts Berry Farm ready to meet the needs of rollercoaster thrill seekers.
+ 64. Food and drink fanatics are in a haven of delectable choices.
+ 65. Wine aficionados will also find easy access to some of the state’s best vino in Paso Robles, Santa Ynez, and even more locally in Tehachapi and Agua Dulce.
+ 66. Beer fanatics will find some of the best West Coast IPAs at Bravery and Lucky Luke’s in Lancaster.
+ 67. Any food option you crave is covered, and we always recommend the authentic and fresh Mexican food that you won’t find anywhere else in the United States.
+ 68. is an equal opportunity employer that values diversity at our company.
+ 69. We encourage people from all walks of life to apply, without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability or any other characteristic protected by law.
+ 70. Our management team does not tolerate discrimination or harassment at any point during our employees’ and applicants’ time with us, especially with respect to recruitment, hiring, placement, promotion, transfer, training, compensation, benefits, employee activities, and general treatment during employment.
+ 71. For purposes of transparency, U.S.
+ 72. Citizenship may be required for some positions with a government clearance and certain other restricted positions.
+ 73. Equal Employment Opportunity is the Law
+ 74. https://www.dol.gov/ofccp/regs/compliance/posters/pdf/eeopost.pdf
+
+====================================================================================================
+#34  Kiewit  |  Senior Expeditor - Industrial Market  |  job_posting
+https://www.adzuna.com/land/ad/5918845172?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=19F23B3D39D5EF7AC943FF233036196F32C759CE
+----------------------------------------------------------------------------------------------------
+  1. Requisition ID: 182623 Job Level: Senior Level Home District/Group: DHO Kiewit Supply Network Department: Supply Chain Management Market: Industrial Employment Type: Full Time Position Overview Lead the expediting response when complex equipment, supplier performance, or manufacturing delays threaten Kiewit's project schedules.
+  2. As a Senior Expeditor, you will own challenging supplier packages, test the credibility of recovery plans, and bring project and supplier leaders the facts and options n…
+
+====================================================================================================
+#35  S&C Electric Company  |  Material Planner  |  job_posting
+https://www.adzuna.com/details/5970686272?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Description As an S&C Electric team member, you’ll work on projects that have real-world impact.
+  2. You’ll help transform the grid for resilient and reliable power worldwide.
+  3. S&C has more than a 100-year history of innovation and has been 100% employee-owned since 2012.
+  4. We continue this legacy as a trusted, forward-thinking leader in the electrical industry.
+  5. You will advance a safer, more reliable, and more resilient electrical grid.
+  6. Our products help the grid adapt to severe weather and transitio…
+
+====================================================================================================
+#36  Pro Coffee Gear  |  Inventory Control Coordinator  |  job_posting
+https://www.adzuna.com/land/ad/5990395125?se=wC-0vJfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=6D715CE8CF7A224D62CEF4DFF06EF1E0769E7900
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description Job Position: Inventory Control Coordinator
+  2. Company: Pro Coffee Gear
+  3. Location: Austin, Texas, USA
+  4. Type: Full-time
+  5. Reports to: Warehouse Manager
+  6. About Us: Pro Coffee Gear is a fast-growing ecommerce and wholesale distributor of commercial and home espresso equipment.
+  7. We serve cafés, roasters, restaurants, and serious home baristas with new and refurbished espresso machines, grinders, and accessories from the most respected brands in coffee.
+
+====================================================================================================
+#37  JOHNSON OUTDOORS INC  |  10-Q filed 2026-02-06  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/788329/000114036126004135/jout-20260102.htm
+----------------------------------------------------------------------------------------------------
+  1. of the purchase price was paid into segregated escrow accounts which were set aside to fund (1) any potential downward purchase price adjustment tied to cash, debt and net working capital levels as of the closing or (2) potential indemnity claims that may be made by the Company against the Seller in connection with the inaccuracy of certain representations and warranties made by the Seller or related to the breach or nonperformance of certain other actions, agreements or conditions related to the acquisition, for a period of
+  2. stemming from changes in U.S. trade policies, tariffs, and the reaction of other countries to such changes; the global outbreaks of disease which may affect market and economic conditions and may have wide-ranging impacts on employees, customers and various aspects of our operations; the Company’s success in implementing its strategic plan, including its targeted sales growth platforms, innovation focus and its increasing digital presence; litigation costs related to actions of and disputes with third parties, including competitors; the Company’s continued success in its working capital management and cost-structure reductions; the Company’s success in integrating strategic acquisitions; the risk of future writedowns of goodwill or other long-lived assets; the ability of the Company’s customers to meet payment obligations; the impact of actions of the Company's competitors with respect to product development or enhancement or the introduction of new products into the Company's markets; movements in foreign currencies, interest rates or commodity costs; fluctuations in the prices of raw materials or the availability of raw materials or components used by the Company; any disruptions in the Company's supply chain as a result of material fluctuations in the Company's order volumes and requirements for raw materials and other components, or the demand for those same raw materials and components by third parties, necessary to manufacture and produce the Company's products including related to shortages in procuring necessary raw materials and components to manufacture and produce such products; the success of the Company’s suppliers and customers and the impact of any consolidation in the industries of the Company's suppliers and customers; the ability of the Company to deploy its capital successfully; unanticipated outcomes related to outsourcing certain manufacturing processes; unanticipated outcomes related to litigation matters; and adverse weather conditions and other factors impacting climate change legislation.
+  3. Shareholders, potential investors and other readers are urged to consider these factors in evaluating the forward-looking statements and are cautioned not to place undue reliance on such forward-looking statements.
+  4. The forward-looking statements included herein are only made as of the date of this filing.
+  5. The Company assumes no obligation, and disclaims any obligation, to update such forward-looking statements to reflect subsequent events or circumstances.
+  6. decrease is consistent with the Company's ongoing efforts to reduce inventory balances.
+  7. Accounts payable were $48,135 at January 2, 2026 compared to $33,491 as of December 27, 2024.
+  8. Cash used for operations totaled $38,415 for the three months ended January 2, 2026 compared to $36,909 during the corresponding period of the prior fiscal year.
+  9. The increase in cash used for operations over the prior year three month period was due primarily to working capital changes between quarters.
+ 10. Depreciation and amortization charges were $5,099 for the three month period ended January 2, 2026 compared to $4,803 for the corresponding period of the prior year.
+ 11. Cash used for investing activities totaled $4,293 for the three months ended January 2, 2026 compared to $6,500 for the corresponding period of the prior fiscal year.
+ 12. The prior year period reflects $12,180 paid to acquire a business, partially offset by proceeds from maturity of investments of $9,764.
+ 13. Capital expenditures were $4,293 in the three months ended January 2, 2026, compared to $4,084 in the prior year to date period.
+ 14. Any additional capital expenditures in fiscal 2026 are expected to be funded by working capital.
+
+====================================================================================================
+#38  RTX Corporation  |  Supply Chain Planner  |  job_posting
+https://www.adzuna.com/land/ad/5952994664?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=0351F21995A5B12228075776DD7D31266DEDA611
+----------------------------------------------------------------------------------------------------
+  1. Date Posted: 2026-11-02 Country: United States of America Location: US-AZ-TUCSON-801 ~ 1151 E Hermans Rd ~ BLDG 801 (External Site) Position Role Type: Onsite U.S.
+  2. Person, or Immigration Status Requirements: Active and transferable U.S. government issued security clearance is required prior to start date.
+  3. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance Security Clearance Type: DoD Clearance: Secret Security Clearance Status: Active and exi…
+
+====================================================================================================
+#39  Curtiss-Wright Corporation  |  Expeditor  |  job_posting
+https://www.adzuna.com/land/ad/5953112126?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=CCE41F39040456DB0AB2700818C257775A0660D1
+----------------------------------------------------------------------------------------------------
+  1. US-NY-East Farmingdale (TR) Full time JR14089 Expeditor We are looking for an Expeditor to join our Target Rock team!
+  2. As our Expeditor you will be responsible for monitoring and performing the movement of materials and finished goods throughout the manufacturing facility.
+  3. Location: East Farmingdale, NY Hourly Salary: $27 to $30 per hour _Please note that the salary range information provided is a general guideline only, reflecting a position based in New York.
+  4. Criteria such as the candidate's q…
+
+====================================================================================================
+#40  Astronics  |  Production Control Specialist I  |  job_posting
+https://www.adzuna.com/land/ad/5949191891?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=05E208EF1C33201B622F67ADDF3688E222158AD4
+----------------------------------------------------------------------------------------------------
+  1. Astronics Connectivity Systems and Certification (formerlyTelefonixPDT and Astronics Armstrong Aerospace) serves as the experienced, global market leader for in-flight entertainment and connectivity (IFEC) solutions for aircraft.
+  2. As a systems certification provider, Astronics CSC has worked on over 100 projects for industry partners to upgrade commercial and business aircraft with new passenger power systems, IFEC navigation, communication and flight safety systems.
+  3. Additionally, Astronics CSC …
+
+====================================================================================================
+#41  Lilly  |  Materials Management Quality Assurance  |  job_posting
+https://www.adzuna.com/land/ad/5932075659?se=vJYQvJfw8RGNIZAeNCbnyQ&utm_medium=api&utm_source=bba22358&v=FA24E7EFFD2EE88571D00F543CF5EADAC0E293ED
+----------------------------------------------------------------------------------------------------
+  1. At Lilly, the work is demanding because patients are waiting.
+  2. We unite caring with discovery to help make life better for people around the world, knowing that every decision, every detail, and every day matters.
+  3. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve.
+  4. This is hard, urgent, selfless work-but …
+
+====================================================================================================
+#42  MSI Express  |  Supply Chain Planner  |  job_posting
+https://www.adzuna.com/details/5919136705?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Job Description: ROLE PURPOSE/ POSITION SUMMARY The Supply Chain Planner is responsible for managing and maintaining strong relationships with customers, ensuring timely and accurate processing of orders, and overseeing the efficient flow of materials to meet customer demand.
+  2. This role involves collaboration with internal teams, such as production, logistics, and quality control, to ensure efficient plant operations and exceptional customer satisfaction.
+  3. KEY ACCOUNTABILITIES/PRIMARY DUTIES & RE…
+
+====================================================================================================
+#43  LOUISIANA-PACIFIC CORP  |  10-Q filed 2026-11-03  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/60519/000006051926000042/lpx-20260930.htm
+----------------------------------------------------------------------------------------------------
+  1. changes in general and global economic conditions, including impacts from rising inflation, supply chain disruptions, or new, ongoing, or escalated geopolitical or military conflicts or tensions;
+  2. changes in the level of home construction and repair and remodel activity, including as a result of labor shortages;
+  3. unplanned interruptions to our manufacturing operations, such as explosions, fires, inclement weather, natural disasters, accidents, equipment failures, labor shortages or disruptions, transportation interruptions, supply interruptions, public health issues (including pandemics and quarantines), riots, civil insurrection or social unrest, looting, protests, strikes, and street demonstrations;
+  4. Adjusted EBITDA increased by $1 million in the three months ended September 30, 2026 compared with the prior-year quarter.
+  5. The improvement was driven by $23 million of net price gains, $4 million from higher sales volumes, and a $2 million decrease in marketing expense, partially offset by a $19 million increase in raw material, freight, and labor costs, along with $6 million of maintenance-related costs and $3 million of unfavorable inventory reduction impacts.
+  6. During the nine months ended September 30, 2026, cash provided by operations was $214 million compared to $315 million during the same period in 2025.
+  7. The decrease was primarily attributable to lower net income and the absence of the prior-year impairment charge, partially offset by changes in working capital.
+
+====================================================================================================
+#44  Elwood Professional  |  Supply Chain Planner  |  job_posting
+https://www.adzuna.com/details/5987625961?utm_medium=api&utm_source=bba22358
+----------------------------------------------------------------------------------------------------
+  1. Supply Chain Planner Your planning skills, our 30-year legacy.
+  2. Grow your career in Ogden.
+  3. What's in it for you?
+  4. Bonus (7-15% of gross pay) Yearly (Performance Based) Medical/Vision/Dental Holiday Pay & PTO 401k And much more!
+  5. Supply Chain Planner Details: Direct Hire position $ 65,000.00 to $ 70,000.00 / annually First Shift Place purchase orders as required based on demand and reschedule and expedite as demand changes.
+  6. Monitor vendor production schedules and vendor capacity to ide…
+
+====================================================================================================
+#45  Arrow International Inc  |  Materials Manager  |  job_posting
+https://www.adzuna.com/land/ad/5990363525?se=vJYQvJfw8RGNIZAeNCbnyQ&utm_medium=api&utm_source=bba22358&v=0A0FF63D474398704885884681E51384B9DB3A4D
+----------------------------------------------------------------------------------------------------
+  1. Job Description Job Description Description:
+  2. Join the Fun at Arrow International!
+  3. Arrow International is the world’s 1 maker of charitable gaming products, from pull tabs and bingo paper to cutting-edge electronic gaming systems.
+  4. Our products power entertainment in social and gaming venues around the globe, and we’re growing fast!
+  5. We're building a winning culture that’s all about teamwork, passion, and innovation.
+  6. At Arrow, you’re not just another employee, you’re part of a high-…
+
+====================================================================================================
+#46  LA-Z-BOY INC  |  10-K filed 2026-06-16  |  sec_filing
+https://www.sec.gov/Archives/edgar/data/57131/000005713126000019/lzb-20260425.htm
+----------------------------------------------------------------------------------------------------
+  1. The following describes our significant practices regarding working capital items.
+  2. For our casegoods business within our Wholesale segment, during fiscal 2026 we imported wood furniture from Asian vendors, resulting in long lead times on these products.
+  3. To address these long lead times and meet our customers' delivery requirements, we typically maintain higher levels of finished goods inventory in our warehouses, as a percentage of sales, of our casegoods products than our upholstery products.
+  4. As noted above, the Company has disposed of a significant portion of this business in the first quarter of fiscal 2027.
+  5. Refer to Note 21, Subsequent Events, for further information on the disposal of a portion of the Casegoods wholesale business.
+  6. As of April 25, 2026, our delivery network primarily consists of nine distribution centers located throughout the United States.
+  7. Our distribution centers allow us to streamline the warehousing and distribution processes for our La-Z-Boy Store network, including both company-owned stores and independently-owned stores.
+  8. Our distribution centers also allow us to reduce the number of individual warehouses needed to supply our retail outlets and help us reduce inventory levels at our manufacturing and retail locations.
+  9. During fiscal 2026, we started a multi-year distribution and home delivery transformation project intended to design and build an even more effective delivery network for our business.
+ 10. This transformation project has already delivered meaningful progress, reducing our distribution centers by six locations as of April 25, 2026 and upon completion, the network will consist of three centralized hubs supported by small format cross docks strategically positioned near our customers and consumers.
+ 11. The project further intends to reduce mileage of inventory traveled across our network, allows us to reach a broader consumer base and decrease our reliance on third party providers, enables improved inventory productivity and working capital levels, and increases the agility of our supply chain to more optimally service our current store footprint with flexibility for growth.
+ 12. While we anticipate that this project will lead to operating margin expansion when completed, given the early stages of our investment, in fiscal 2026 we incurred, and will continue to incur, friction costs that impact our operating profits.
+ 13. In manufacturing furniture, we use various types of wood, fabrics, leather, upholstered filling material, including polyurethane foam, steel, other raw materials, and metal components.
+ 14. Additionally, our manufacturing processes and plant operations use various electrical equipment and components and tooling.
+ 15. Because we are dependent on outside suppliers for these items, fluctuations in their price, availability, and quality have had, and could continue to have, a negative effect on our cost of sales and our ability to meet our customers' demands.
+ 16. We have a higher concentration in upholstery sales, including motion furniture, than many of our competitors, and the effects of price and wage inflation related to steel, polyurethane foam, wood, electrical components for power units, leather and fabric or quantity shortages of such materials or parts have had, and could continue to have, a significant negative impact on our business.
+ 17. Competitive and marketing pressures may prevent us from passing along price increases to our customers, and the inability to meet our customers' demands could cause us to lose sales.
+ 18. If we cannot successfully recruit and retain key employees and skilled workers or we experience the unexpected loss of those employees, our operations may be negatively impacted.
+ 19. A shortage of qualified personnel along with continued labor cost inflation may require us to further enhance our compensation in order to compete effectively in the hiring and retention of qualified employees.
+ 20. As part of our plan to dispose a portion of our Casegoods wholesale business, during fiscal 2026 we completed the sale of the Casegoods headquarters building and related fixed assets, resulting in a $3.9 million gain recorded in SG&A expense.
+ 21. Additionally, we recorded an impairment charge of $3.1 million in cost of sales to reduce inventory classified as held for sale to
+ 22. During fiscal 2026, net cash provided by operating activities was $204.1 million, primarily attributable to net income, adjusted for non-cash items, and a reduction in inventory levels to align production with incoming order trends.
+ 23. Net cash provided by operating activities in fiscal 2026 was $16.8 million higher than the same period a year ago primarily due to favorable changes to working capital and deferred taxes along with a smaller reduction of customer deposits, partially offset by an increase in prepaid income taxes and lower net income, adjusted for non-cash items.
+ 24. Trade accounts receivable arise from the sale of products on trade credit terms.
+ 25. On a quarterly basis, we review all significant accounts as to their past due balances, as well as collectability of the outstanding trade accounts receivable for possible write off.
+ 26. It is our policy to write off the accounts receivable against the allowance account when we deem the receivable to be uncollectible.
+ 27. Additionally, we review orders from dealers that are significantly past due, and we ship product only when our ability to collect payment from our customer for the new order is probable.
+ 28. million during the third quarter of fiscal 2026 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 29. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 30. million during the fourth quarter of fiscal 2025 and first quarter of fiscal 2026 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 31. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 32. million during the third and fourth quarters of fiscal 2025 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 33. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 34. million during the second and third quarters of fiscal 2025 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 35. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 36. million during the first and second quarters of fiscal 2025 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 37. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 38. million during the fourth quarter of fiscal 2024 and first quarter fiscal 2025 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 39. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 40. million during the third and fourth quarters of fiscal 2024 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 41. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 42. million during the second and third quarters of fiscal 2024 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 43. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 44. million during the first and second quarters of fiscal 2024 and the remaining consideration included forgiveness of accounts receivable and payments based on working capital adjustments.
+ 45. As part of the acquisition, we recorded an indefinite-lived intangible asset of $
+ 46. million in cost of sales to reduce inventory then classified as held for sale to its fair value on the upholstery portion of our Casegoods business which was subsequently sold during the fourth quarter of fiscal 2026 at its carrying value.
+ 47. Both the gain on sale and impairment charge were recorded in the Wholesale segment.

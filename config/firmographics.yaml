@@ -1,0 +1,12 @@
+# Manual company facts (optional). Use this when you KNOW a fact from a reliable public page.
+# Anything here wins over what the pipeline found. Keys are company names (any spelling).
+#
+# Example:
+#   "Acme Manufacturing":
+#     domain: acmemfg.com
+#     employees: 850
+#     employees_source: company website, About page
+#     is_manufacturing: true
+#     country: US
+
+companies: {}

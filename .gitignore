@@ -1,0 +1,13 @@
+# secrets: never upload
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# working data (large; recreated by running the pipeline)
+# ...but the exported sample run (CSV/JSON) is committed on purpose
+data/*
+!data/exports/

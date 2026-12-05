@@ -1,0 +1,234 @@
+# Stockly buying signals. The GTM team can add or edit a signal here — no code change needed.
+#
+# Fields:
+#   id                 unique id (used in output)
+#   name               human name
+#   strength           Very high | High | Medium-high | Conditional | Low
+#   stockly_alignment  Stockly modules this signal maps to (shown to sales)
+#   meaning            what the pain is (sent to the LLM)
+#   direct_keywords    regex patterns (case-insensitive). A hit = DIRECT match.
+#   direct_confidence  confidence for a keyword hit (0-1)
+#   exclude_context    if the same sentence contains one of these words, the keyword hit is ignored
+#   indirect_examples  examples of the pain said in other words (sent to the LLM)
+#   pattern            (optional) signal found from the pattern of postings, not one posting
+
+signals:
+
+  - id: material_shortages_disrupt_production
+    name: Material shortages disrupt production
+    strength: Very high
+    stockly_alignment: [Shortage Alerts]
+    meaning: Missing materials or parts stop or slow production lines.
+    direct_keywords:
+      - '\bmaterials? shortages?'
+      - '\bparts? shortages?'
+      - '\bcomponent shortages?'
+      - '\bsupply shortages?'
+      - '\bshortages? of (raw )?materials'
+      - '\bline[- ]down\b'
+    direct_confidence: 0.9
+    indirect_examples:
+      - "Keep the line running when parts don't arrive"
+      - "Production delays caused by unavailable components"
+
+  - id: excess_and_shortages_coexist
+    name: Excess inventory and shortages coexist
+    strength: Very high
+    stockly_alignment: [Inventory Optimization]
+    meaning: The company has too much of some items and too little of others at the same time.
+    direct_keywords:
+      - '\bexcess\b.{0,60}\bshortages?\b'
+      - '\bshortages?\b.{0,60}\bexcess\b'
+      - '\boverstock.{0,40}stock[- ]?outs?'
+    direct_confidence: 0.9
+    indirect_examples:
+      - "Balance overstock on slow movers while protecting critical parts"
+      - "Right-size inventory: too much of what we don't need, not enough of what we do"
+
+  - id: safety_stock_lead_time_review
+    name: Safety stock and lead times reviewed periodically
+    strength: Very high
+    stockly_alignment: [Inventory Policy]
+    meaning: Planners periodically review and reset safety stock, reorder points or lead-time parameters.
+    direct_keywords:
+      - '\bsafety stock'
+      - '\breorder points?\b'
+      - '\b(review|update|maintain)\w*\b.{0,40}\blead[- ]times?\b'
+      - '\bmin[/-]max\b'
+    direct_confidence: 0.8
+    indirect_examples:
+      - "Maintain planning parameters in the ERP item master"
+      - "Tune buffer levels as demand changes"
+
+  - id: supplier_delays_manual_investigation
+    name: Supplier delays require manual order-impact investigation
+    strength: Very high
+    stockly_alignment: [Supplier Collaboration, Order Impact]
+    meaning: People manually chase late suppliers and work out which orders or jobs will slip.
+    direct_keywords:
+      - '\bsupplier delays?\b'
+      - '\bdelays? from suppliers\b'
+      - '\bsupplier delivery (issues|problems|delays)\b'
+    direct_confidence: 0.85
+    indirect_examples:
+      - "Chase past-due POs and tell production which jobs will slip"
+      - "Follow up with vendors on open orders and communicate impact to customers"
+
+  - id: pfep_kanban_implementation
+    name: PFEP or Kanban implementation
+    strength: Very high
+    stockly_alignment: [Replenishment]
+    meaning: The plant is rolling out PFEP, Kanban or pull-based replenishment.
+    direct_keywords:
+      - '\bPFEP\b'
+      - '\bplan for every part\b'
+      - '\bkanbans?\b'
+    direct_confidence: 0.9
+    exclude_context: [agile, scrum, jira, sprint, software development, devops]
+    exclude_doc_context: [scrum master, agile, azure devops, jira]   # software Kanban, not factory Kanban
+    indirect_examples:
+      - "Design point-of-use replenishment loops and two-bin systems"
+      - "Set up supermarkets and pull signals on the line"
+
+  - id: inventory_reduction_mandate
+    name: Inventory reduction mandate without service compromise
+    strength: Very high
+    stockly_alignment: [Inventory Optimization]
+    meaning: Leadership wants lower inventory while keeping on-time delivery or service levels.
+    direct_keywords:
+      - '\breduc\w* (our |total |overall )?inventor'
+      - '\binventory reductions?\b'
+      - '\blower inventory levels\b'
+      - '\bdecreas\w* inventor'
+    direct_confidence: 0.9
+    indirect_examples:
+      - "Improve inventory turns and free up working capital"
+      - "Optimize working capital tied up in stock"
+
+  - id: manual_daily_shortage_reports
+    name: Manual daily shortage reports
+    strength: High
+    stockly_alignment: [Dashboard]
+    meaning: Someone builds a shortage list or report by hand, often daily.
+    direct_keywords:
+      - '\bshortages? reports?\b'
+      - '\bshortages? lists?\b'
+      - '\bdaily shortages?\b'
+    direct_confidence: 0.9
+    indirect_examples:
+      - "Own the morning hot list of short parts for production"
+      - "Publish the daily list of missing components to the floor"
+
+  - id: emergency_purchases_expediting
+    name: Emergency purchases / expediting
+    strength: High
+    stockly_alignment: [Shortage Alerts]
+    meaning: Buyers rush orders, pay for fast shipping or expedite parts to avoid stoppages.
+    direct_keywords:
+      - '\bexpedit(?:e|es|ed|ing|er|ers|or|ors)\b'   # not "expedition"
+      - '\brush orders?\b'
+      - '\bemergency (purchases?|buys?|orders?)\b'
+    direct_confidence: 0.85
+    exclude_context: [hiring process, application process]
+    # restaurant "expeditor" jobs and Greenhouse-style food service postings are not purchasing
+    exclude_doc_context: [kitchen, restaurant, front-of-house, front of house, dishes, food expeditor, guests]
+    indirect_examples:
+      - "Work with suppliers on premium freight to protect ship dates"
+      - "Pull in hot parts to meet customer commitments"
+
+  - id: confirmed_vs_requested_dates
+    name: Confirmed dates differ from requested dates
+    strength: High
+    stockly_alignment: [Supplier Collaboration]
+    meaning: Supplier confirmed/promise dates do not match the dates the company asked for.
+    direct_keywords:
+      - '\bpromise dates?\b'
+      - '\bconfirmed (delivery )?dates?\b'
+      - '\brequested (delivery )?dates?\b'
+      - '\border acknowledge?ments?\b'
+    direct_confidence: 0.7
+    indirect_examples:
+      - "Reconcile supplier acknowledgments against need dates"
+      - "Push suppliers to pull in delivery dates"
+
+  - id: frequent_schedule_revisions
+    name: Frequent production schedule revisions
+    strength: High
+    stockly_alignment: [Production Planning]
+    meaning: The production schedule changes often because of material or demand changes.
+    direct_keywords:
+      - '\bschedule (changes|revisions|adjustments)\b'
+      - '\breschedul\w*'
+      - '\bre-?sequenc\w*'
+    direct_confidence: 0.7
+    indirect_examples:
+      - "Adjust the build plan daily based on material availability"
+      - "Constantly shifting priorities on the shop floor"
+
+  - id: increasing_product_variety
+    name: Increasing product variety
+    strength: High
+    stockly_alignment: [Planning]
+    meaning: More SKUs, configurations or a high product mix makes planning harder.
+    direct_keywords:
+      - '\bhigh[- ]mix\b'
+      - '\bSKU proliferation\b'
+      - '\bproduct variety\b'
+      - '\b(growing|increasing|expanding) (number of )?(SKUs|product lines|product configurations)\b'
+    direct_confidence: 0.8
+    indirect_examples:
+      - "Support a fast-growing catalog of custom configurations"
+
+  - id: difficulty_hiring_planners
+    name: Difficulty hiring experienced planners
+    strength: Medium-high
+    stockly_alignment: [Planning Copilot]
+    meaning: The company struggles to hire experienced material or production planners.
+    direct_keywords:
+      - '\b(hard|difficult)[- ]to[- ]fill\b'
+    direct_confidence: 0.7
+    pattern:
+      title_regex: '\b(material|materials|production|supply|mrp|master)?\s*(planner|scheduler)s?\b|\bbuyer[ /-]planner\b'
+      min_open_roles: 3          # several planner roles open at once
+      min_posting_age_days: 90   # or one planner role open 90+ days
+      confidence: 0.75
+    indirect_examples:
+      - "The same Material Planner role reposted for 90+ days"
+
+  - id: knowledge_concentrated
+    name: Knowledge concentrated in a few employees
+    strength: Medium-high
+    stockly_alignment: [Knowledge Capture]
+    meaning: Planning know-how sits with a few people and is not written down.
+    direct_keywords:
+      - '\btribal knowledge\b'
+      - '\bsingle point of failure\b'
+      - '\bknowledge transfer\b'
+    direct_confidence: 0.75
+    indirect_examples:
+      - "Document planning rules that today live in one planner's head"
+
+  - id: erp_modernization
+    name: ERP modernization
+    strength: Conditional
+    stockly_alignment: [ERP Integration]
+    meaning: The company is implementing, upgrading or migrating its ERP.
+    direct_keywords:
+      - '\bERP (implementation|migration|upgrade|transition|conversion)\b'
+      - '\bS/4\s?HANA\b'
+      - '\bnew ERP\b'
+    direct_confidence: 0.85
+    indirect_examples:
+      - "Support the go-live of our new business system"
+
+  - id: corporate_ai_initiative
+    name: Corporate AI initiative
+    strength: Low
+    stockly_alignment: [AI Copilot]
+    meaning: The company announces a general AI or machine-learning initiative.
+    direct_keywords:
+      - '\bAI (initiative|strategy|transformation|program)\b'
+      - '\bgenerative AI\b'
+    direct_confidence: 0.8
+    indirect_examples:
+      - "Drive digital transformation with machine learning"

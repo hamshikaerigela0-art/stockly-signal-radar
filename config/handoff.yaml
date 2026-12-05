@@ -1,0 +1,51 @@
+# Sales hand-off: who to contact and what to say, per signal. The GTM team can edit this.
+# The outreach line is built ONLY from the verified evidence quote (no invented facts).
+
+default_persona: Materials Manager
+
+signals:
+  material_shortages_disrupt_production:
+    persona: VP Operations / Plant Manager
+    pitch: We help plants like yours see shortages days earlier, with live alerts on top of your ERP.
+  excess_and_shortages_coexist:
+    persona: VP Supply Chain
+    pitch: Stockly shows where you are over- and under-stocked, part by part, so you can rebalance.
+  safety_stock_lead_time_review:
+    persona: Materials Manager
+    pitch: Stockly keeps safety stock and lead times up to date automatically, instead of periodic manual reviews.
+  supplier_delays_manual_investigation:
+    persona: Director of Procurement / Purchasing Manager
+    pitch: Stockly shows which orders a late PO will hit, without the manual chase.
+  pfep_kanban_implementation:
+    persona: Lean / Continuous Improvement Manager
+    pitch: Stockly sizes kanban and replenishment levels from your ERP data, so the rollout stays right-sized.
+  inventory_reduction_mandate:
+    persona: VP Supply Chain / CFO
+    pitch: We help teams cut inventory without hurting on-time delivery.
+  manual_daily_shortage_reports:
+    persona: Materials Manager
+    pitch: We help teams like yours replace that list with live shortage alerts.
+  emergency_purchases_expediting:
+    persona: Purchasing Manager
+    pitch: We help buyers see shortages early enough to avoid paying for expediting.
+  confirmed_vs_requested_dates:
+    persona: Purchasing Manager
+    pitch: Stockly flags supplier date changes and the orders they affect, as soon as they happen.
+  frequent_schedule_revisions:
+    persona: Production Planning Manager
+    pitch: Stockly checks material availability before the schedule changes, not after.
+  increasing_product_variety:
+    persona: VP Operations
+    pitch: Stockly keeps planning manageable as your product mix grows.
+  difficulty_hiring_planners:
+    persona: Supply Chain Director
+    pitch: Stockly takes routine planning work off your team while you hire.
+  knowledge_concentrated:
+    persona: Supply Chain Director
+    pitch: Stockly captures your planners' rules so they don't live in one person's head.
+  erp_modernization:
+    persona: VP Operations / IT Director
+    pitch: Stockly sits on top of your ERP, so planning improves from day one of the new system.
+  corporate_ai_initiative:
+    persona: CIO
+    pitch: Stockly is practical AI for inventory planning, built on your existing ERP.

@@ -1,0 +1,3023 @@
+[
+  {
+    "rank": 1,
+    "company": "Stratolaunch",
+    "domain": "stratolaunch.com",
+    "location": "Mojave, California, United States",
+    "score": 29.7,
+    "tier": "Hot",
+    "signals": 6,
+    "top_signals": "Material shortages disrupt production; PFEP or Kanban implementation; Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts; Replenishment; Planning Copilot; Supplier Collaboration; Inventory Optimization",
+    "last_seen": "2026-11-27",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw your Production Planner posting: \"Identify and resolve production issues, parts shortages, tooling gaps, and resource bottlenecks before they…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'manufacturing environment'; job text mentions 'shop floor'; size unknown (kept, flagged)",
+    "sources": "adzuna; greenhouse",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.93 recency (10 days old) x 1.10 (3 documents) = 4.58",
+      "PFEP or Kanban implementation: 5 (Very high) x 0.90 conf x 0.93 recency (10 days old) = 4.17",
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.93 recency (10 days old) x 1.10 (3 documents) = 3.46",
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.94 recency (8 days old) x 1.15 (4 documents) = 2.43",
+      "Confirmed dates differ from requested dates: 4 (High) x 0.70 conf x 0.72 recency (43 days old) = 2.01",
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.80 conf x 0.48 recency (96 days old) = 1.91",
+      "Sum of signals = 18.56",
+      "Breadth: 6 different signals -> x 1.60",
+      "Score = 29.70",
+      "Tier = Hot (score >= 8 and has a High signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Stratolaunch is seeking a hands-on a Maintenance Expeditor to help the aircraft maintenance team in the efficient execution of the work scope performed to the aircraft; maintenance, preventive maintenance, inspections, and alterations.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5449503008",
+        "published_at": "2026-10-09",
+        "confidence": 0.85,
+        "reason": "States \"Expeditor\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "pfep_kanban_implementation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Monitor and maintain point-of-use inventory, Kanban bins, and floor-stock levels; conduct cycle counts and stock audits to ensure physical inventory matches ERP system records.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5494266008",
+        "published_at": "2026-11-25",
+        "confidence": 0.9,
+        "reason": "States \"Kanban\" directly.",
+        "stockly_alignment": [
+          "Replenishment"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Work with Production Control Planners and Inventory teams to prioritize and expedite critical-path shortages and minimize manufacturing line stoppages.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5494266008",
+        "published_at": "2026-11-25",
+        "confidence": 0.85,
+        "reason": "States \"expedite\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Identify and resolve production issues, parts shortages, tooling gaps, and resource bottlenecks before they disrupt the shop floor execution.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5494276008",
+        "published_at": "2026-11-25",
+        "confidence": 0.9,
+        "reason": "States \"parts shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Review open purchase orders and help identify potential material shortages, late deliveries, and other supply risks.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008",
+        "published_at": "2026-10-23",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Assist with expediting critical materials to support production schedules and customer commitments.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008",
+        "published_at": "2026-10-23",
+        "confidence": 0.85,
+        "reason": "States \"expediting\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "confirmed_vs_requested_dates",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Support supplier communication regarding order acknowledgments, delivery schedules, quality documentation, and corrective actions.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008",
+        "published_at": "2026-10-23",
+        "confidence": 0.7,
+        "reason": "States \"order acknowledgments\" directly.",
+        "stockly_alignment": [
+          "Supplier Collaboration"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "indirect",
+        "evidence_quote": "Monitor shortages, backorders, delayed shipments, and other material constraints.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5449503008",
+        "published_at": "2026-10-09",
+        "confidence": 0.8,
+        "reason": "The role specifically monitors material shortages and constraints affecting operations.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "indirect",
+        "evidence_quote": "Minimize excess inventory and obsolescence.",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5411066008",
+        "published_at": "2026-08-31",
+        "confidence": 0.8,
+        "reason": "The responsibility to minimize excess stock directly reflects an inventory reduction objective.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5980704509?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=735144D617A027AAAEF164EDCB7E4C36845C3362",
+        "published_at": "2026-11-27",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Aircraft Maintenance Scheduler",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5449457008",
+        "published_at": "2026-10-09",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5494276008",
+        "published_at": "2026-11-25",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Stratolaunch",
+        "domain": "stratolaunch.com",
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Program Scheduler",
+        "source_type": "job_posting",
+        "source_url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5472032008",
+        "published_at": "2026-11-03",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "company": "RECARO Aircraft Seating Americas LLC",
+    "domain": "",
+    "location": "Haslet, Tarrant County",
+    "score": 22.95,
+    "tier": "Hot",
+    "signals": 4,
+    "top_signals": "Material shortages disrupt production; Supplier delays require manual order-impact investigation; Manual daily shortage reports",
+    "stockly_modules": "Shortage Alerts; Supplier Collaboration; Order Impact; Dashboard",
+    "last_seen": "2026-12-03",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw your Supply Chain Parts Expeditor posting: \"Track and report the status of purchased parts, monitor shortage reports, and coordinate with…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'shop floor'; job text mentions 'MRP'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.98 recency (3 days old) = 4.40",
+      "Supplier delays require manual order-impact investigation: 5 (Very high) x 0.85 conf x 0.98 recency (2 days old) x 1.05 (2 documents) = 4.39",
+      "Manual daily shortage reports: 4 (High) x 0.90 conf x 0.98 recency (3 days old) = 3.52",
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.98 recency (2 days old) x 1.05 (2 documents) = 3.52",
+      "Sum of signals = 15.83",
+      "Breadth: 4 different signals -> x 1.45",
+      "Score = 22.95",
+      "Tier = Hot (score >= 8 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Track and report the status of purchased parts, monitor shortage reports, and coordinate with Purchasing, Logistics, Incoming Inspection, Quality, and production teams to resolve material shortages.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5987144000?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=0DDA55522AD0EB818B133AE3DBBFD0DA87250630",
+        "published_at": "2026-12-02",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "manual_daily_shortage_reports",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Track and report the status of purchased parts, monitor shortage reports, and coordinate with Purchasing, Logistics, Incoming Inspection, Quality, and production teams to resolve material shortages.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5987144000?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=0DDA55522AD0EB818B133AE3DBBFD0DA87250630",
+        "published_at": "2026-12-02",
+        "confidence": 0.9,
+        "reason": "States \"shortage reports\" directly.",
+        "stockly_alignment": [
+          "Dashboard"
+        ]
+      },
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "supplier_delays_manual_investigation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Responsible for managing supplier delivery dates and adjusting for changes in the master production schedule or mitigation/expediting due to supplier delays or part nonconformity.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5987397376?se=QFVrv5fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=B24EC4ED4F27F4017EF07B3BDFC6E17728DC36FF",
+        "published_at": "2026-12-03",
+        "confidence": 0.85,
+        "reason": "States \"supplier delays\" directly.",
+        "stockly_alignment": [
+          "Supplier Collaboration",
+          "Order Impact"
+        ]
+      },
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Responsible for managing supplier delivery dates and adjusting for changes in the master production schedule or mitigation/expediting due to supplier delays or part nonconformity.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5987397376?se=QFVrv5fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=B24EC4ED4F27F4017EF07B3BDFC6E17728DC36FF",
+        "published_at": "2026-12-03",
+        "confidence": 0.85,
+        "reason": "States \"expediting\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "supplier_delays_manual_investigation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Responsible for managing supplier delivery dates and adjusting for changes in the master production schedule or mitigation/expediting due to supplier delays or part nonconformity.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5962678605?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-12",
+        "confidence": 0.85,
+        "reason": "States \"supplier delays\" directly.",
+        "stockly_alignment": [
+          "Supplier Collaboration",
+          "Order Impact"
+        ]
+      },
+      {
+        "company": "RECARO Aircraft Seating Americas LLC",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Responsible for managing supplier delivery dates and adjusting for changes in the master production schedule or mitigation/expediting due to supplier delays or part nonconformity.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5962678605?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-12",
+        "confidence": 0.85,
+        "reason": "States \"expediting\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "company": "Arista Networks, Inc.",
+    "domain": "",
+    "location": "Santa Clara, CA",
+    "score": 13.97,
+    "tier": "Hot",
+    "signals": 3,
+    "top_signals": "Material shortages disrupt production; Excess inventory and shortages coexist; Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts; Inventory Optimization",
+    "last_seen": "2026-11-04",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"ces of supply, which increases the risk of supply shortages, extended lead times or…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3576 (manufacturing); job text mentions 'manufacturing plant'; size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.79 recency (31 days old) x 1.10 (3 documents) = 3.90",
+      "Excess inventory and shortages coexist: 5 (Very high) x 0.90 conf x 0.79 recency (31 days old) x 1.10 (3 documents) = 3.90",
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.79 recency (31 days old) x 1.10 (3 documents) = 2.95",
+      "Sum of signals = 10.75",
+      "Breadth: 3 different signals -> x 1.30",
+      "Score = 13.97",
+      "Tier = Hot (score >= 8 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "ces of supply, which increases the risk of supply shortages, extended lead times or supply changes;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000078/anet-20260331.htm",
+        "published_at": "2026-05-06",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "excess_and_shortages_coexist",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Further, extended supplier lead times on some newer technologies can create greater pressure on our ability to forecast future demand, which can lead to excess inventory or product shortages and to delays",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000078/anet-20260331.htm",
+        "published_at": "2026-05-06",
+        "confidence": 0.9,
+        "reason": "States \"excess inventory or product shortages\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "In addition, our component suppliers change their selling prices frequently in response to market trends, including industry-wide increases in demand such as has occurred in the market for memory and silicon, or charge additional fees to expedite orders, and because we do not have contracts wit",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000078/anet-20260331.htm",
+        "published_at": "2026-05-06",
+        "confidence": 0.85,
+        "reason": "States \"expedite\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "ces of supply, which increases the risk of supply shortages, extended lead times or supply changes;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+        "published_at": "2026-11-04",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "excess_and_shortages_coexist",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Further, extended supplier lead times on some newer technologies can create greater pressure on our ability to forecast future demand, which can lead to excess inventory or product shortages and to delays",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+        "published_at": "2026-11-04",
+        "confidence": 0.9,
+        "reason": "States \"excess inventory or product shortages\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "trends, including industry-wide increases in demand such as has occurred in the market for memory and silicon, or charge additional fees to expedite orders, and because we do not have guaranteed pricing wit",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+        "published_at": "2026-11-04",
+        "confidence": 0.85,
+        "reason": "States \"expedite\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "ces of supply, which increases the risk of supply shortages, extended lead times or supply changes;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+        "published_at": "2026-08-05",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "excess_and_shortages_coexist",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Further, extended supplier lead times on some newer technologies can create greater pressure on our ability to forecast future demand, which can lead to excess inventory or product shortages and to delays",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+        "published_at": "2026-08-05",
+        "confidence": 0.9,
+        "reason": "States \"excess inventory or product shortages\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Arista Networks, Inc.",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "trends, including industry-wide increases in demand such as has occurred in the market for memory and silicon, or charge additional fees to expedite orders, and because we do not have guaranteed pricing wit",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm",
+        "published_at": "2026-08-05",
+        "confidence": 0.85,
+        "reason": "States \"expedite\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "company": "Vontier",
+    "domain": "",
+    "location": "Five Points, Wake County",
+    "score": 9.59,
+    "tier": "Hot",
+    "signals": 2,
+    "top_signals": "PFEP or Kanban implementation; Inventory reduction mandate without service compromise",
+    "stockly_modules": "Replenishment; Inventory Optimization",
+    "last_seen": "2026-11-25",
+    "buyer_persona": "Lean / Continuous Improvement Manager",
+    "outreach_angle": "Saw your Analyst, Materials Management & Procurement posting: \"The primary job responsibilities are to ensure the inventory and kanban cards are sized…\" Stockly sizes kanban and replenishment levels from your ERP data, so the rollout stays right-sized.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "PFEP or Kanban implementation: 5 (Very high) x 0.90 conf x 0.93 recency (10 days old) = 4.17",
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.93 recency (10 days old) = 4.17",
+      "Sum of signals = 8.34",
+      "Breadth: 2 different signals -> x 1.15",
+      "Score = 9.59",
+      "Tier = Hot (score >= 8 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Vontier",
+        "domain": null,
+        "signal_id": "pfep_kanban_implementation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "The primary job responsibilities are to ensure the inventory and kanban cards are sized correctly, monitor kanban execution through daily audits, and identify opportunities to reduce inventory through improving the kanban design.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5978412389?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-25",
+        "confidence": 0.9,
+        "reason": "States \"kanban\" directly.",
+        "stockly_alignment": [
+          "Replenishment"
+        ]
+      },
+      {
+        "company": "Vontier",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "The primary job responsibilities are to ensure the inventory and kanban cards are sized correctly, monitor kanban execution through daily audits, and identify opportunities to reduce inventory through improving the kanban design.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5978412389?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-25",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "company": "Lockheed Martin",
+    "domain": "",
+    "location": "Littleton, Arapahoe County",
+    "score": 4.47,
+    "tier": "Warm",
+    "signals": 1,
+    "top_signals": "PFEP or Kanban implementation",
+    "stockly_modules": "Replenishment",
+    "last_seen": "2026-12-04",
+    "buyer_persona": "Lean / Continuous Improvement Manager",
+    "outreach_angle": "Saw your Production Control Assistant Sr - Second Shift posting: \"In this role you are responsible for maintaining Kanban inventory integrity across all material…\" Stockly sizes kanban and replenishment levels from your ERP data, so the rollout stays right-sized.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; job text mentions 'manufacturing environment'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "PFEP or Kanban implementation: 5 (Very high) x 0.90 conf x 0.99 recency (1 days old) = 4.47",
+      "Sum of signals = 4.47",
+      "Score = 4.47",
+      "Tier = Warm (score >= 4 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Lockheed Martin",
+        "domain": null,
+        "signal_id": "pfep_kanban_implementation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "In this role you are responsible for maintaining Kanban inventory integrity across all material flows on second shift.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5989629633?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=6BA40B89DCD6B13DBD36DF6992E21EEFF6D455CD",
+        "published_at": "2026-12-04",
+        "confidence": 0.9,
+        "reason": "States \"Kanban\" directly.",
+        "stockly_alignment": [
+          "Replenishment"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "company": "Senior Aerospace Steico",
+    "domain": "",
+    "location": "Oceanside, San Diego County",
+    "score": 4.47,
+    "tier": "Warm",
+    "signals": 1,
+    "top_signals": "PFEP or Kanban implementation",
+    "stockly_modules": "Replenishment",
+    "last_seen": "2026-12-04",
+    "buyer_persona": "Lean / Continuous Improvement Manager",
+    "outreach_angle": "Saw your KanBan Operator posting: \"Pay: $17.00 - $18.00 an hour depending on experience Safety – Integrity – Customer…\" Stockly sizes kanban and replenishment levels from your ERP data, so the rollout stays right-sized.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; name contains 'aerospace'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "PFEP or Kanban implementation: 5 (Very high) x 0.90 conf x 0.99 recency (1 days old) = 4.47",
+      "Sum of signals = 4.47",
+      "Score = 4.47",
+      "Tier = Warm (score >= 4 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Senior Aerospace Steico",
+        "domain": null,
+        "signal_id": "pfep_kanban_implementation",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Pay: $17.00 - $18.00 an hour depending on experience Safety – Integrity – Customer Focus – Respect & Trust – Accountability – Excellence As a KanBan Operator you will: Processing parts through the Kanban production area including cutting of material to specific lengths using horizontal band",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5990163524?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-12-04",
+        "confidence": 0.9,
+        "reason": "States \"KanBan\" directly.",
+        "stockly_alignment": [
+          "Replenishment"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "company": "BEYOND MEAT, INC.",
+    "domain": "",
+    "location": "El Segundo, CA",
+    "score": 4.27,
+    "tier": "Warm",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-11-10",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"of our review of our global operations initiated in 2023 (“Global Operations Review”); changes…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": 589,
+    "icp_notes": "country US; manufacturing: SEC SIC code 2000 (manufacturing); 589 employees (stated in 10-K)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.82 recency (25 days old) x 1.15 (4 documents) = 4.27",
+      "Sum of signals = 4.27",
+      "Score = 4.27",
+      "Tier = Warm (score >= 4 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "BEYOND MEAT, INC.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "of our review of our global operations initiated in 2023 (“Global Operations Review”); changes to our pricing architecture; cash-accretive inventory reduction initiatives; and further cost-reduction initiatives;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000037/bynd-20260328.htm",
+        "published_at": "2026-05-07",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "BEYOND MEAT, INC.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "of our review of our global operations initiated in 2023 (“Global Operations Review”); changes to our pricing architecture; cash-accretive inventory reduction initiatives; and further cost-reduction initiatives;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000055/bynd-20260627.htm",
+        "published_at": "2026-08-06",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "BEYOND MEAT, INC.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "of our review of our global operations initiated in 2023 (“Global Operations Review”); changes to our pricing architecture; cash-accretive inventory reduction initiatives; and further cost-reduction initiatives;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000079/bynd-20260926.htm",
+        "published_at": "2026-11-10",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "BEYOND MEAT, INC.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "of our review of our global operations initiated in 2023 (“Global Operations Review”); changes to our pricing architecture; cash-accretive inventory reduction initiatives; and further cost-reduction initiatives;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000022/bynd-20251231.htm",
+        "published_at": "2026-04-09",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "company": "Electromed, Inc.",
+    "domain": "",
+    "location": "New Prague, MN",
+    "score": 4.08,
+    "tier": "Warm",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-11-10",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"component or raw material shortages, changes to lead times or significant price increases, inflationary…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3845 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.82 recency (25 days old) x 1.10 (3 documents) = 4.08",
+      "Sum of signals = 4.08",
+      "Score = 4.08",
+      "Tier = Warm (score >= 4 and has a Very high signal)"
+    ],
+    "evidence": [
+      {
+        "company": "Electromed, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "component or raw material shortages, changes to lead times or significant price increases, inflationary trends in electronic components, and uncertainty related to trade regulations (including, but not limited to, changes to tariffs);",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1488917/000143774926036166/elmd20260930_10q.htm",
+        "published_at": "2026-11-10",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Electromed, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "component or raw material shortages, changes to lead times or significant price increases and changes to trade regulations (including, but not limited to, changes to tariffs);",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1488917/000143774926016429/elmd20260331_10q.htm",
+        "published_at": "2026-05-12",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Electromed, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "component or raw material shortages, changes to lead times or significant price increases and changes to trade regulations (including, but not limited to, changes to tariffs);",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1488917/000143774926003635/elmd20251231_10q.htm",
+        "published_at": "2026-02-10",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "company": "AIRGAIN INC",
+    "domain": "",
+    "location": "San Diego, CA",
+    "score": 3.9,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-11-10",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"While we are experiencing demand growth, we anticipate memory-driven supply shortages to constrain our…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3663 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.82 recency (25 days old) x 1.05 (2 documents) = 3.90",
+      "Sum of signals = 3.90",
+      "Score = 3.90",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "AIRGAIN INC",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "While we are experiencing demand growth, we anticipate memory-driven supply shortages to constrain our consumer market.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1272842/000119312526335336/airg-20260630.htm",
+        "published_at": "2026-08-05",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "AIRGAIN INC",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "While we are experiencing demand growth, we anticipate memory-driven supply shortages to constrain our consumer market.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1272842/000119312526455520/airg-20260930.htm",
+        "published_at": "2026-11-10",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "company": "Outset Medical, Inc.",
+    "domain": "",
+    "location": "San Jose, CA",
+    "score": 3.9,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-11-04",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"including implementing restructuring plans to streamline its overall organizational structure and renegotiating commitments with…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3845 (manufacturing); job text mentions 'manufacturing facility'; size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.79 recency (31 days old) x 1.10 (3 documents) = 3.90",
+      "Sum of signals = 3.90",
+      "Score = 3.90",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Outset Medical, Inc.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "including implementing restructuring plans to streamline its overall organizational structure and renegotiating commitments with suppliers to reduce inventory, management expects to continue to incur operating losses in the near term while the Company makes investments to support its anticipated",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1484612/000119312526212481/om-20260331.htm",
+        "published_at": "2026-05-07",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Outset Medical, Inc.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "including implementing restructuring plans to streamline its overall organizational structure and renegotiating commitments with suppliers to reduce inventory, management expects to continue to incur operating losses in the near term while the Company makes investments to support its anticipated",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1484612/000119312526338432/om-20260630.htm",
+        "published_at": "2026-08-06",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "Outset Medical, Inc.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "including implementing restructuring plans to streamline its overall organizational structure and renegotiating commitments with suppliers to reduce inventory, management expects to continue to incur operating losses in the near term while the Company makes investments to support its anticipated",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1484612/000119312526447683/om-20260930.htm",
+        "published_at": "2026-11-04",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "company": "LOUISIANA-PACIFIC CORP",
+    "domain": "",
+    "location": "Nashville, TN",
+    "score": 3.52,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-11-03",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"increase in raw material, freight, and labor costs, along with $6 million of maintenance-related…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 2400 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.78 recency (32 days old) = 3.52",
+      "Sum of signals = 3.52",
+      "Score = 3.52",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "LOUISIANA-PACIFIC CORP",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "increase in raw material, freight, and labor costs, along with $6 million of maintenance-related costs and $3 million of unfavorable inventory reduction impacts.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/60519/000006051926000042/lpx-20260930.htm",
+        "published_at": "2026-11-03",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "company": "Acron Aviation",
+    "domain": "acronaviation.com",
+    "location": "Grand Rapids, Kent County",
+    "score": 3.49,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Manual daily shortage reports",
+    "stockly_modules": "Dashboard",
+    "last_seen": "2026-12-01",
+    "buyer_persona": "Materials Manager",
+    "outreach_angle": "Saw your Production Planner & Buyer posting: \"Own the shortage hot list, ensuring clear ownership, due dates, and escalation\" We help teams like yours replace that list with live shortage alerts.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'MRP'; job text mentions 'work orders'; size unknown (kept, flagged)",
+    "sources": "adzuna; lever",
+    "score_breakdown": [
+      "Manual daily shortage reports: 4 (High) x 0.90 conf x 0.97 recency (4 days old) = 3.49",
+      "Sum of signals = 3.49",
+      "Score = 3.49",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Acron Aviation",
+        "domain": "acronaviation.com",
+        "signal_id": "manual_daily_shortage_reports",
+        "strength": "High",
+        "match_type": "indirect",
+        "evidence_quote": "Own the shortage hot list, ensuring clear ownership, due dates, and escalation",
+        "source_type": "job_posting",
+        "source_url": "https://jobs.lever.co/acronaviation/b74dbb4b-1c84-4e88-aac1-3bb9bfd90283",
+        "published_at": "2026-12-01",
+        "confidence": 0.9,
+        "reason": "The role requires taking ownership of a shortage hot list to track missing items.",
+        "stockly_alignment": [
+          "Dashboard"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "company": "UNION CARBIDE CORP /NEW/",
+    "domain": "",
+    "location": "Seadrift, TX",
+    "score": 3.39,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-10-23",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"These volume increases were partially offset by decreases in plastics used for wire and…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 2860 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.72 recency (43 days old) x 1.05 (2 documents) = 3.39",
+      "Sum of signals = 3.39",
+      "Score = 3.39",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "UNION CARBIDE CORP /NEW/",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "These volume increases were partially offset by decreases in ethylene glycol and plastics used for wire and cable applications, driven by lower demand and raw material shortages.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/100790/000002991526000031/ucc-20260331.htm",
+        "published_at": "2026-04-24",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "UNION CARBIDE CORP /NEW/",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "These volume increases were partially offset by decreases in plastics used for wire and cable applications driven by lower demand and raw material shortages in ethylene glycols.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/100790/000002991526000094/ucc-20260930.htm",
+        "published_at": "2026-10-23",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "company": "HORST ENGINEERING & MANUFACTURING CO",
+    "domain": "",
+    "location": "East Hartford, Hartford County",
+    "score": 3.35,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-12-03",
+    "buyer_persona": "Purchasing Manager",
+    "outreach_angle": "Saw your Account Manager II posting: \"The Account Manager is to be the “point person” for his/her assigned customers, responsible…\" We help buyers see shortages early enough to avoid paying for expediting.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: name contains 'manufacturing'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.98 recency (2 days old) = 3.35",
+      "Sum of signals = 3.35",
+      "Score = 3.35",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "HORST ENGINEERING & MANUFACTURING CO",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "The Account Manager is to be the “point person” for his/her assigned customers, responsible for everything from issuing quotations to entering and expediting orders and leading all problem resolution to satisfactory conclusion for both the customer and Horst.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5988463462?se=QFVrv5fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=bba22358&v=4A40D1A1F9A46F9A5FFAAE2BDDFE914ABB566AB2",
+        "published_at": "2026-12-03",
+        "confidence": 0.85,
+        "reason": "States \"expediting\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "company": "Hirsh Precision",
+    "domain": "",
+    "location": "Mead, Weld County",
+    "score": 3.13,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Increasing product variety",
+    "stockly_modules": "Planning",
+    "last_seen": "2026-12-02",
+    "buyer_persona": "VP Operations",
+    "outreach_angle": "Saw your Senior Supply Chain Planning Leader, MRP and Scheduling posting: \"The challenge Picture a complex build with tight tolerances for a medical device, a…\" Stockly keeps planning manageable as your product mix grows.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; name contains 'precision'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Increasing product variety: 4 (High) x 0.80 conf x 0.98 recency (3 days old) = 3.13",
+      "Sum of signals = 3.13",
+      "Score = 3.13",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Hirsh Precision",
+        "domain": null,
+        "signal_id": "increasing_product_variety",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "The challenge Picture a complex build with tight tolerances for a medical device, a critical aerospace assembly queuing behind it, and a high-mix industrial order entering the pipeline.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5986303876?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-12-02",
+        "confidence": 0.8,
+        "reason": "States \"high-mix\" directly.",
+        "stockly_alignment": [
+          "Planning"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 16,
+    "company": "Ludlum Measurement, Inc",
+    "domain": "",
+    "location": "Sweetwater, Nolan County",
+    "score": 2.78,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-11-09",
+    "buyer_persona": "Purchasing Manager",
+    "outreach_angle": "Saw your Production Control Expeditor posting: \"Ludlum Measurements, Inc. is seeking a detail-oriented and dependable Production Control Expeditor to join…\" We help buyers see shortages early enough to avoid paying for expediting.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.82 recency (26 days old) = 2.78",
+      "Sum of signals = 2.78",
+      "Score = 2.78",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Ludlum Measurement, Inc",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Ludlum Measurements, Inc. is seeking a detail-oriented and dependable Production Control Expeditor to join our Production Control team in Sweetwater, Texas.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5959686234?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-09",
+        "confidence": 0.85,
+        "reason": "States \"Expeditor\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 17,
+    "company": "NIKE, Inc.",
+    "domain": "",
+    "location": "Beaverton, OR",
+    "score": 2.75,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-10-02",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"This includes liquidating inventory through increased markdowns across NIKE Direct, and higher sales returns…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3021 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.61 recency (64 days old) = 2.75",
+      "Sum of signals = 2.75",
+      "Score = 2.75",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "NIKE, Inc.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "This includes liquidating inventory through increased markdowns across NIKE Direct, and higher sales returns and discounts with our wholesale partners to reduce inventory and create capacity for new product.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm",
+        "published_at": "2026-10-02",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 18,
+    "company": "Curtiss-Wright Corporation",
+    "domain": "",
+    "location": "Farmingdale, Nassau County",
+    "score": 2.68,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-11-04",
+    "buyer_persona": "Purchasing Manager",
+    "outreach_angle": "Saw your Expeditor posting: \"US-NY-East Farmingdale (TR) Full time JR14089 Expeditor We are looking for an Expeditor to…\" We help buyers see shortages early enough to avoid paying for expediting.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'manufacturing facility'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.79 recency (31 days old) = 2.68",
+      "Sum of signals = 2.68",
+      "Score = 2.68",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Curtiss-Wright Corporation",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "US-NY-East Farmingdale (TR) Full time JR14089 Expeditor We are looking for an Expeditor to join our Target Rock team!",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5953112126?se=4nYSvpfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=bba22358&v=CCE41F39040456DB0AB2700818C257775A0660D1",
+        "published_at": "2026-11-04",
+        "confidence": 0.85,
+        "reason": "States \"Expeditor\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 19,
+    "company": "BAE Systems",
+    "domain": "",
+    "location": "Nashua, Hillsborough County",
+    "score": 2.57,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-12-04",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Supply Chain Planner II roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; job text mentions 'MRP'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.99 recency (1 days old) x 1.15 (11 documents) = 2.57",
+      "Sum of signals = 2.57",
+      "Score = 2.57",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Material/Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5988053108?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=20FE7A98E854BD66F870F8B76150B37B93311F7E",
+        "published_at": "2026-12-03",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner II",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5989785186?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=25370F6ACC6F1CAE8B48C53EB38F0CE1B955B64A",
+        "published_at": "2026-12-04",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner Sr.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5948144733?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=38DD54F74E02EE57E88F3C4C646D6938CBA343F9",
+        "published_at": "2026-10-31",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner II (Onsite)",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5958202367?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=9F63F32201D7CB791FAA45F521A71CDE013E073C",
+        "published_at": "2026-11-08",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner Sr - Sustainment",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5979847589?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=C38C1ED9D3AAA8C8D98E626CA492BE668C427E6C",
+        "published_at": "2026-11-26",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Factory Supply Chain Planner - SAS Production",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5940605507?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=C2E17D3234A2D66E157B6E9623E60B165031EA41",
+        "published_at": "2026-10-24",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Factory Facing Supply Chain Planner 4/10 schedule",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5953175259?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=2790D9B0EC0B4F888C5167C36F0313461ACB37A3",
+        "published_at": "2026-11-04",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner Sr",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5920622805?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-10-09",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner II",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5956587416?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-07",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner Sr",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5949348820?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-01",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "BAE Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Senior Production Control Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5946870604?se=uA9ZvZfw8RGb37NghlP-ew&utm_medium=api&utm_source=bba22358&v=0A03CBB86239FD5B6222E0001DE2B1AFE186988B",
+        "published_at": "2026-10-30",
+        "confidence": 0.75,
+        "reason": "11 planner roles open at once (9 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 20,
+    "company": "Future Form Manufacturing",
+    "domain": "",
+    "location": "Greenbrae, Washoe County",
+    "score": 2.48,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-10-25",
+    "buyer_persona": "Purchasing Manager",
+    "outreach_angle": "Saw your Buyer / Planner posting: \"One person plans, sources, buys, and expedites the material, and is accountable when it…\" We help buyers see shortages early enough to avoid paying for expediting.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: name contains 'manufacturing'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.73 recency (41 days old) = 2.48",
+      "Sum of signals = 2.48",
+      "Score = 2.48",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Future Form Manufacturing",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "One person plans, sources, buys, and expedites the material, and is accountable when it is late, short, or over-stocked.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5941461602?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-10-25",
+        "confidence": 0.85,
+        "reason": "States \"expedites\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 21,
+    "company": "Flowserve Corporation",
+    "domain": "",
+    "location": "Golden Acres, Harris County",
+    "score": 2.46,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-12-04",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Production Planner roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; job text mentions 'shop floor'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.99 recency (1 days old) x 1.10 (3 documents) = 2.46",
+      "Sum of signals = 2.46",
+      "Score = 2.46",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Flowserve Corporation",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5990501986?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=B03DB282C63870FF1D737D1EF064D5CC64E2E668",
+        "published_at": "2026-12-04",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Flowserve Corporation",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5989998054?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=8F664E8A9E74B1D44A1F2B2376E3F30EBE6D3805",
+        "published_at": "2026-12-04",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Flowserve Corporation",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5937854944?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=0A66E056763D6D7D207EB85742E919B3D98E0E09",
+        "published_at": "2026-10-22",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 22,
+    "company": "Honeywell Aerospace",
+    "domain": "",
+    "location": "Sharpsburg, Wilson County",
+    "score": 2.32,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-11-21",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Production Planner I roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; name contains 'aerospace'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.90 recency (14 days old) x 1.15 (4 documents) = 2.32",
+      "Sum of signals = 2.32",
+      "Score = 2.32",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Honeywell Aerospace",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner I",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5974125159?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=328E810AB39F4B91BAE205A7D6D443369EB13E7B",
+        "published_at": "2026-11-21",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner II",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5963146204?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=9F0FC0E7103C84F64DBC259F47533EB00BB56E19",
+        "published_at": "2026-11-12",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner I",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5974112434?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=D8DC96A04F683308F239BAE6ECF888C0B2B27992",
+        "published_at": "2026-11-21",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner II",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5955626173?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=B5688C427AC6CF4304D898C7680FAACEFB4E0FF4",
+        "published_at": "2026-11-06",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 23,
+    "company": "Kitchen Food Company Limited",
+    "domain": "",
+    "location": "Hopkinsville, Christian County",
+    "score": 2.21,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Frequent production schedule revisions",
+    "stockly_modules": "Production Planning",
+    "last_seen": "2026-11-04",
+    "buyer_persona": "Production Planning Manager",
+    "outreach_angle": "Saw your Supply Chain Planner posting: \"Communicate schedule changes, priorities, and constraints to relevant stakeholders\" Stockly checks material availability before the schedule changes, not after.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'MRP'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Frequent production schedule revisions: 4 (High) x 0.70 conf x 0.79 recency (31 days old) = 2.21",
+      "Sum of signals = 2.21",
+      "Score = 2.21",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Kitchen Food Company Limited",
+        "domain": null,
+        "signal_id": "frequent_schedule_revisions",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "Communicate schedule changes, priorities, and constraints to relevant stakeholders.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5952823149?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-04",
+        "confidence": 0.7,
+        "reason": "States \"schedule changes\" directly.",
+        "stockly_alignment": [
+          "Production Planning"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 24,
+    "company": "Zimmer Biomet",
+    "domain": "",
+    "location": "Winona Lake, Kosciusko County",
+    "score": 2.17,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-11-18",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Production Planner roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.88 recency (17 days old) x 1.10 (3 documents) = 2.17",
+      "Sum of signals = 2.17",
+      "Score = 2.17",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Zimmer Biomet",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Materials Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5918897160?se=5mJQuJfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=4C805AFFEEDBD814243003E1F3E5CF29CCA22E8D",
+        "published_at": "2026-10-08",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Zimmer Biomet",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5970351815?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=B5705221C0DCA3ADDDA4087D56AE47550D3B29DB",
+        "published_at": "2026-11-18",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Zimmer Biomet",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Sr Supply Chain Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5941420319?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=1153F3664C9BC8E32D323AD7AAB96A7F4020B773",
+        "published_at": "2026-10-25",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 25,
+    "company": "Emerson",
+    "domain": "",
+    "location": "Elyria, Lorain County",
+    "score": 2.17,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-11-12",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Production Planner roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; job text mentions 'manufacturing environment'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.84 recency (23 days old) x 1.15 (4 documents) = 2.17",
+      "Sum of signals = 2.17",
+      "Score = 2.17",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Emerson",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5963181729?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=8C60289DE002BD1608E692CB05371D812D4BBCA4",
+        "published_at": "2026-11-12",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Emerson",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5928833870?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=DE5116E847E5116DBADC7820AC749BDF755200B4",
+        "published_at": "2026-10-15",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Emerson",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5945640603?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=2E1B83229A3831E5BE276489211252795364B50B",
+        "published_at": "2026-10-29",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Emerson",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5941377550?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=7342376AF94E79830FE14470C63C15E9BE271873",
+        "published_at": "2026-10-25",
+        "confidence": 0.75,
+        "reason": "4 planner roles open at once (1 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 26,
+    "company": "Fujifilm",
+    "domain": "",
+    "location": "North Kingstown, Washington County",
+    "score": 2.09,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-11-13",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Supply Chain Planner 3 roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.84 recency (22 days old) x 1.10 (3 documents) = 2.09",
+      "Sum of signals = 2.09",
+      "Score = 2.09",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Fujifilm",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5937417115?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=A52C7D994FF65C4E1443B8613FB4D704561B546B",
+        "published_at": "2026-10-22",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Fujifilm",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Senior Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5937417105?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=558AE937763C4493E089C6D72A19A0D5F21EFA9F",
+        "published_at": "2026-10-22",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Fujifilm",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Supply Chain Planner 3",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5964576860?se=eqJqu5fw8RGd66TepZIIPg&utm_medium=api&utm_source=bba22358&v=375093A06E333C1B8A935683C367D39557DC6C15",
+        "published_at": "2026-11-13",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (3 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 27,
+    "company": "Stellant Systems",
+    "domain": "",
+    "location": "Torrance, Los Angeles County",
+    "score": 2.06,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Difficulty hiring experienced planners",
+    "stockly_modules": "Planning Copilot",
+    "last_seen": "2026-11-11",
+    "buyer_persona": "Supply Chain Director",
+    "outreach_angle": "Saw you have several Material Planner roles open. Stockly takes routine planning work off your team while you hire.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: Adzuna category 'manufacturing-jobs'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "Difficulty hiring experienced planners: 3 (Medium-high) x 0.75 conf x 0.83 recency (24 days old) x 1.10 (3 documents) = 2.06",
+      "Sum of signals = 2.06",
+      "Score = 2.06",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Stellant Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Material Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5961590961?se=5mJQuJfw8RGU6tOc0o34Tw&utm_medium=api&utm_source=bba22358&v=CE6DCB4DAE661D4F2A25B9459EC0337DA2026B10",
+        "published_at": "2026-11-11",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Stellant Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Material Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5960469931?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-11-10",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      },
+      {
+        "company": "Stellant Systems",
+        "domain": null,
+        "signal_id": "difficulty_hiring_planners",
+        "strength": "Medium-high",
+        "match_type": "indirect",
+        "evidence_quote": "Production Planner",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/land/ad/5950537516?se=YtfguZfw8RGY4okLTBGrZA&utm_medium=api&utm_source=bba22358&v=A558227551ED5DD382AA7D141AA6B0B3D8123A8E",
+        "published_at": "2026-11-02",
+        "confidence": 0.75,
+        "reason": "3 planner roles open at once (2 distinct titles).",
+        "stockly_alignment": [
+          "Planning Copilot"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 28,
+    "company": "PLEXUS CORP",
+    "domain": "",
+    "location": "Neenah, WI",
+    "score": 1.95,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-08-06",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"$(297.5) million in inventory cash flows driven by an increase in inventory associated with…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3672 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.39 recency (121 days old) x 1.10 (3 documents) = 1.95",
+      "Sum of signals = 1.95",
+      "Score = 1.95",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "PLEXUS CORP",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "$(85.8) million in inventory cash flows driven by an increase in inventory associated with ramping programs in the three months ended January 3, 2026 compared to a decrease in inventory driven by inventory reduction efforts in the three months ended December 28, 2024.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/785786/000078578626000016/plxs-20260103.htm",
+        "published_at": "2026-02-05",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "PLEXUS CORP",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "$(297.5) million in inventory cash flows driven by an increase in inventory associated with ramping programs in the nine months ended July 4, 2026 compared to a decrease in inventory driven by inventory reduction efforts in the nine months ended June 28, 2025.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/785786/000078578626000054/plxs-20260704.htm",
+        "published_at": "2026-08-06",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "PLEXUS CORP",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "$(170.7) million in inventory cash flows driven by an increase in inventory associated with ramping programs in the six months ended April 4, 2026 compared to a decrease in inventory driven by inventory reduction efforts in the six months ended March 29, 2025.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/785786/000078578626000031/plxs-20260404.htm",
+        "published_at": "2026-05-07",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 29,
+    "company": "Seneca Foods Corp",
+    "domain": "",
+    "location": "Marion, NY",
+    "score": 1.86,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-08-06",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"We experienced material cost increases to various production inputs during the last several years…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": 2995,
+    "icp_notes": "country US; manufacturing: SEC SIC code 2033 (manufacturing); name contains 'foods'; 2,995 employees (stated in 10-K)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.39 recency (121 days old) x 1.05 (2 documents) = 1.86",
+      "Sum of signals = 1.86",
+      "Score = 1.86",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Seneca Foods Corp",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "The Company experienced material cost increases to various production inputs during the last several years due to a number of factors, including but not limited to, supply chain disruptions, steel supply and pricing, raw material shortages, inflationary pressure, and labor shortages.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926020290/senea20260331_10k.htm",
+        "published_at": "2026-06-11",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Seneca Foods Corp",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "We experienced material cost increases to various production inputs during the last several years due to a number of factors, including but not limited to, supply chain disruptions, steel supply and pricing, raw material shortages, inflationary pressure, and labor shortages.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/88948/000143774926026264/senea20260627_10q.htm",
+        "published_at": "2026-08-06",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 30,
+    "company": "WHIRLPOOL CORP /DE/",
+    "domain": "",
+    "location": "Benton Harbor, MI",
+    "score": 1.79,
+    "tier": "Watch",
+    "signals": 2,
+    "top_signals": "Inventory reduction mandate without service compromise; Material shortages disrupt production",
+    "stockly_modules": "Inventory Optimization; Shortage Alerts",
+    "last_seen": "2026-05-07",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"Net earnings margins were negatively impacted by lower volume, primarily driven by the significant…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3630 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.20 recency (212 days old) = 0.88",
+      "Material shortages disrupt production: 5 (Very high) x 0.70 conf x 0.20 recency (212 days old) = 0.68",
+      "Sum of signals = 1.56",
+      "Breadth: 2 different signals -> x 1.15",
+      "Score = 1.79",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "WHIRLPOOL CORP /DE/",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Net earnings margins were negatively impacted by lower volume, primarily driven by the significant industry demand decline in North America, the cost associated with inventory reduction efforts",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000036/whr-20260331.htm",
+        "published_at": "2026-05-07",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "WHIRLPOOL CORP /DE/",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "indirect",
+        "evidence_quote": "we expect to continue to experience the following impacts: a global shortage of certain components, such as semiconductors, raw material and input cost inflation, and fluctuations in logistics availability, timing and costs.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000036/whr-20260331.htm",
+        "published_at": "2026-05-07",
+        "confidence": 0.7,
+        "reason": "Identifies ongoing global shortages of components and raw materials affecting operations.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 31,
+    "company": "TITAN INTERNATIONAL INC",
+    "domain": "",
+    "location": "West Chicago, IL",
+    "score": 1.76,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-07-30",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"The change was primarily due to lower sales volumes in the Americas, driven by…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3312 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.37 recency (128 days old) x 1.05 (2 documents) = 1.76",
+      "Sum of signals = 1.76",
+      "Score = 1.76",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "TITAN INTERNATIONAL INC",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Foreign currency translation had a favorable impact on sales of approximately 3.1%, which was partially offset by lower sales volumes in the Americas, driven by lower farm income, higher financing costs, and continued inventory reduction initiatives by OEM customers.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/899751/000089975126000041/twi-20260331.htm",
+        "published_at": "2026-04-30",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      },
+      {
+        "company": "TITAN INTERNATIONAL INC",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "The change was primarily due to lower sales volumes in the Americas, driven by lower farm income, higher financing costs, and continued inventory reduction initiatives by OEM customers.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/899751/000089975126000063/twi-20260630.htm",
+        "published_at": "2026-07-30",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 32,
+    "company": "ENERGY FOCUS, INC/DE",
+    "domain": "",
+    "location": "Solon, OH",
+    "score": 1.72,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-08-11",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"Additionally, global supply chain and logistics constraints and the ongoing evolution of international trade…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3640 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.80 conf x 0.41 recency (116 days old) x 1.05 (2 documents) = 1.72",
+      "Sum of signals = 1.72",
+      "Score = 1.72",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "ENERGY FOCUS, INC/DE",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "indirect",
+        "evidence_quote": "Additionally, global supply chain and logistics constraints and the ongoing evolution of international trade policies are impacting our inventory purchasing strategy, as we seek to manage both shortages of available components and longer lead times in obtaining components while pursuing cost-effectiveness measures to enhance profitability.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026033901/efoi-20260331.htm",
+        "published_at": "2026-05-12",
+        "confidence": 0.8,
+        "reason": "The company explicitly cites managing component shortages and longer lead times affecting their inventory and production strategy.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "ENERGY FOCUS, INC/DE",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "indirect",
+        "evidence_quote": "Additionally, global supply chain and logistics constraints and the ongoing evolution of international trade policies are impacting our inventory purchasing strategy, as we seek to manage both shortages of available components and longer lead times in obtaining components while pursuing cost-effectiveness measures to enhance profitability.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026055517/efoi-20260630.htm",
+        "published_at": "2026-08-11",
+        "confidence": 0.8,
+        "reason": "The company explicitly cites managing shortages of available components and longer lead times.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 33,
+    "company": "Rocky Mountain Chocolate Factory, Inc.",
+    "domain": "",
+    "location": "Durango, CO",
+    "score": 1.48,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-07-14",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"Significant items subject to such estimates and assumptions include the estimate of the reserve…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 2060 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.33 recency (144 days old) = 1.48",
+      "Sum of signals = 1.48",
+      "Score = 1.48",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Rocky Mountain Chocolate Factory, Inc.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Significant items subject to such estimates and assumptions include the estimate of the reserve for uncollectible accounts, revenue recognition and the reserve to reduce inventory to net realizable value.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526303159/rmcf-20260531.htm",
+        "published_at": "2026-07-14",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 34,
+    "company": "Optex Systems Holdings Inc",
+    "domain": "",
+    "location": "Richardson, TX",
+    "score": 1.01,
+    "tier": "Watch",
+    "signals": 3,
+    "top_signals": "Material shortages disrupt production; Safety stock and lead times reviewed periodically; Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts; Inventory Policy",
+    "last_seen": "2025-12-17",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-K: \"We have experienced market wide material shortages\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3827 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.07 recency (353 days old) = 0.30",
+      "Safety stock and lead times reviewed periodically: 5 (Very high) x 0.80 conf x 0.07 recency (353 days old) = 0.26",
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.07 recency (353 days old) = 0.22",
+      "Sum of signals = 0.78",
+      "Breadth: 3 different signals -> x 1.30",
+      "Score = 1.01",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Optex Systems Holdings Inc",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "We have experienced market wide material shortages",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315225028071/form10-k.htm",
+        "published_at": "2025-12-17",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      },
+      {
+        "company": "Optex Systems Holdings Inc",
+        "domain": null,
+        "signal_id": "safety_stock_lead_time_review",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "higher inventory “safety stock” levels to ensure adequate lead time to replenish critical supplies.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315225028071/form10-k.htm",
+        "published_at": "2025-12-17",
+        "confidence": 0.8,
+        "reason": "States \"safety stock\" directly.",
+        "stockly_alignment": [
+          "Inventory Policy"
+        ]
+      },
+      {
+        "company": "Optex Systems Holdings Inc",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "alternative source for one of our key components and expedited our other suppliers to support the increased production",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315225028071/form10-k.htm",
+        "published_at": "2025-12-17",
+        "confidence": 0.85,
+        "reason": "States \"expedited\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 35,
+    "company": "Suncrete, Inc.",
+    "domain": "",
+    "location": "Tulsa, OK",
+    "score": 0.94,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-05-15",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"Also, there have historically been periods of supply shortages in the concrete industry, particularly…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3272 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.21 recency (204 days old) = 0.94",
+      "Sum of signals = 0.94",
+      "Score = 0.94",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Suncrete, Inc.",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Also, there have historically been periods of supply shortages in the concrete industry, particularly in a strong economy.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526226854/d139148d10q.htm",
+        "published_at": "2026-05-15",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 36,
+    "company": "BK Technologies Corp",
+    "domain": "",
+    "location": "West Melbourne, FL",
+    "score": 0.93,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-05-14",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"consumer confidence and spending, the introduction of or changes in tariffs or trade barriers,…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3663 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.21 recency (205 days old) = 0.93",
+      "Sum of signals = 0.93",
+      "Score = 0.93",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "BK Technologies Corp",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "consumer confidence and spending, the introduction of or changes in tariffs or trade barriers, supply chain and labor disruptions, materials shortages, political and social unrest, geopolitical conflicts, and global or local recession.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2186/000143774926016870/bkti20260331c_10q.htm",
+        "published_at": "2026-05-14",
+        "confidence": 0.9,
+        "reason": "States \"materials shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 37,
+    "company": "Sleep Number Corp",
+    "domain": "",
+    "location": "Minneapolis, MN",
+    "score": 0.91,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-05-12",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"labor challenges, foreign currency fluctuations, inflation, climate or other disasters and resulting supply shortages,…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 2510 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.20 recency (207 days old) = 0.91",
+      "Sum of signals = 0.91",
+      "Score = 0.91",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Sleep Number Corp",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "labor challenges, foreign currency fluctuations, inflation, climate or other disasters and resulting supply shortages, and",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/827187/000082718726000041/snbr-20260404.htm",
+        "published_at": "2026-05-12",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 38,
+    "company": "Magnum Opus IT Inc.",
+    "domain": "",
+    "location": "US",
+    "score": 0.84,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "ERP modernization",
+    "stockly_modules": "ERP Integration",
+    "last_seen": "2026-12-04",
+    "buyer_persona": "VP Operations / IT Director",
+    "outreach_angle": "Saw your SAP MRP Consultant posting: \"With the recent implementation of S/4 HANA, we are facing challenges in the MRP…\" Stockly sits on top of your ERP, so planning improves from day one of the new system.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: job text mentions 'MRP'; size unknown (kept, flagged)",
+    "sources": "adzuna",
+    "score_breakdown": [
+      "ERP modernization: 1 (Conditional) x 0.85 conf x 0.99 recency (1 days old) = 0.84",
+      "Sum of signals = 0.84",
+      "Score = 0.84",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Magnum Opus IT Inc.",
+        "domain": null,
+        "signal_id": "erp_modernization",
+        "strength": "Conditional",
+        "match_type": "direct",
+        "evidence_quote": "With the recent implementation of S/4 HANA, we are facing challenges in the MRP space, particularly with automotive supersession.",
+        "source_type": "job_posting",
+        "source_url": "https://www.adzuna.com/details/5989977720?utm_medium=api&utm_source=bba22358",
+        "published_at": "2026-12-04",
+        "confidence": 0.85,
+        "reason": "States \"S/4 HANA\" directly.",
+        "stockly_alignment": [
+          "ERP Integration"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 39,
+    "company": "BALCHEM CORP",
+    "domain": "",
+    "location": "Montvale, NJ",
+    "score": 0.83,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-04-30",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"(12) raw material shortages or price increases;\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": 1368,
+    "icp_notes": "country US; manufacturing: SEC SIC code 2800 (manufacturing); 1,368 employees (stated in 10-Q)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.19 recency (219 days old) = 0.83",
+      "Sum of signals = 0.83",
+      "Score = 0.83",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "BALCHEM CORP",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "(12) raw material shortages or price increases;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/9326/000000932626000018/bcpc-20260331.htm",
+        "published_at": "2026-04-30",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 40,
+    "company": "SOLESENCE, INC.",
+    "domain": "",
+    "location": "Romeoville, IL",
+    "score": 0.66,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-03-31",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-K: \"statements, the Company has recorded an allowance to reduce inventory relating to excess quantities…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": 115,
+    "icp_notes": "country US; manufacturing: SEC SIC code 2844 (manufacturing); 115 employees (stated in 10-K)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.15 recency (249 days old) = 0.66",
+      "Sum of signals = 0.66",
+      "Score = 0.66",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "SOLESENCE, INC.",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "statements, the Company has recorded an allowance to reduce inventory relating to excess quantities or the obsolescence of certain",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126007345/slsn-10k_123125.htm",
+        "published_at": "2026-03-31",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 41,
+    "company": "BRADY CORP",
+    "domain": "",
+    "location": "Milwaukee, WI",
+    "score": 0.49,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-02-19",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"Increased cost of raw materials, labor, material shortages and supply chain disruptions, including as…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3990 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.11 recency (289 days old) = 0.49",
+      "Sum of signals = 0.49",
+      "Score = 0.49",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "BRADY CORP",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Increased cost of raw materials, labor, material shortages and supply chain disruptions, including as a result of tariffs or other impacts of the global trade environment",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000007/brc-20260131.htm",
+        "published_at": "2026-02-19",
+        "confidence": 0.9,
+        "reason": "States \"material shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 42,
+    "company": "ARTS WAY MANUFACTURING CO INC",
+    "domain": "",
+    "location": "Armstrong, IA",
+    "score": 0.46,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-02-12",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-K: \"Management monitors the carrying value of inventories using inventory control and review processes that…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": 66,
+    "icp_notes": "country US; manufacturing: SEC SIC code 3523 (manufacturing); name contains 'manufacturing'; 66 employees (stated in 10-K)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.10 recency (296 days old) = 0.46",
+      "Sum of signals = 0.46",
+      "Score = 0.46",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "ARTS WAY MANUFACTURING CO INC",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "Management monitors the carrying value of inventories using inventory control and review processes that include, but are not limited to, sales forecast review, inventory status reports, and inventory reduction programs.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/7623/000143774926003904/artw20251130_10k.htm",
+        "published_at": "2026-02-12",
+        "confidence": 0.9,
+        "reason": "States \"inventory reduction\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 43,
+    "company": "O-I Glass, Inc. /DE/",
+    "domain": "",
+    "location": "Perrysburg, OH",
+    "score": 0.46,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-02-12",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-K: \"accrued liabilities for carbon emissions, partially offset by approximately $75 million related to temporary…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3221 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.10 recency (296 days old) = 0.46",
+      "Sum of signals = 0.46",
+      "Score = 0.46",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "O-I Glass, Inc. /DE/",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "accrued liabilities for carbon emissions, partially offset by approximately $75 million related to temporary curtailments of production volumes, primarily in Europe, to balance supply and demand and reduce inventory levels and other items",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/812074/000110465926014319/oi-20251231x10k.htm",
+        "published_at": "2026-02-12",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 44,
+    "company": "JOHNSON OUTDOORS INC",
+    "domain": "",
+    "location": "Racine, WI",
+    "score": 0.44,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-02-06",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"decrease is consistent with the Company's ongoing efforts to reduce inventory balances\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3949 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.10 recency (302 days old) = 0.44",
+      "Sum of signals = 0.44",
+      "Score = 0.44",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "JOHNSON OUTDOORS INC",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "decrease is consistent with the Company's ongoing efforts to reduce inventory balances.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/788329/000114036126004135/jout-20260102.htm",
+        "published_at": "2026-02-06",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 45,
+    "company": "Blue Bird Corp",
+    "domain": "",
+    "location": "Macon, GA",
+    "score": 0.43,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Material shortages disrupt production",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-02-04",
+    "buyer_persona": "VP Operations / Plant Manager",
+    "outreach_angle": "Saw in your 10-Q: \"supply shortages and supplier financial risk, especially from our single-source suppliers impacted by public…\" We help plants like yours see shortages days earlier, with live alerts on top of your ERP.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3713 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Material shortages disrupt production: 5 (Very high) x 0.90 conf x 0.10 recency (304 days old) = 0.43",
+      "Sum of signals = 0.43",
+      "Score = 0.43",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Blue Bird Corp",
+        "domain": null,
+        "signal_id": "material_shortages_disrupt_production",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "supply shortages and supplier financial risk, especially from our single-source suppliers impacted by public health crises;",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000007/blbd-20251227.htm",
+        "published_at": "2026-02-04",
+        "confidence": 0.9,
+        "reason": "States \"supply shortages\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 46,
+    "company": "UNIFI INC",
+    "domain": "",
+    "location": "Greensboro, NC",
+    "score": 0.43,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Inventory reduction mandate without service compromise",
+    "stockly_modules": "Inventory Optimization",
+    "last_seen": "2026-02-04",
+    "buyer_persona": "VP Supply Chain / CFO",
+    "outreach_angle": "Saw in your 10-Q: \"The decrease in inventories was driven by concerted efforts to reduce inventory levels in…\" We help teams cut inventory without hurting on-time delivery.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 2200 (manufacturing); size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Inventory reduction mandate without service compromise: 5 (Very high) x 0.90 conf x 0.10 recency (304 days old) = 0.43",
+      "Sum of signals = 0.43",
+      "Score = 0.43",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "UNIFI INC",
+        "domain": null,
+        "signal_id": "inventory_reduction_mandate",
+        "strength": "Very high",
+        "match_type": "direct",
+        "evidence_quote": "The decrease in inventories was driven by concerted efforts to reduce inventory levels in response to the lower demand environment.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/100726/000119312526037524/ufi-20251228.htm",
+        "published_at": "2026-02-04",
+        "confidence": 0.9,
+        "reason": "States \"reduce inventor\" directly.",
+        "stockly_alignment": [
+          "Inventory Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "rank": 47,
+    "company": "Thermon Group Holdings, Inc.",
+    "domain": "",
+    "location": "Austin, TX",
+    "score": 0.33,
+    "tier": "Watch",
+    "signals": 1,
+    "top_signals": "Emergency purchases / expediting",
+    "stockly_modules": "Shortage Alerts",
+    "last_seen": "2026-02-05",
+    "buyer_persona": "Purchasing Manager",
+    "outreach_angle": "Saw in your 10-Q: \"increase in costs of these materials due to: the impact of tariffs, use of…\" We help buyers see shortages early enough to avoid paying for expediting.",
+    "employees": "unknown",
+    "icp_notes": "country US; manufacturing: SEC SIC code 3620 (manufacturing); job text mentions 'fabrication'; size unknown (kept, flagged)",
+    "sources": "sec_edgar",
+    "score_breakdown": [
+      "Emergency purchases / expediting: 4 (High) x 0.85 conf x 0.10 recency (303 days old) = 0.33",
+      "Sum of signals = 0.33",
+      "Score = 0.33",
+      "Tier = Watch (low score)"
+    ],
+    "evidence": [
+      {
+        "company": "Thermon Group Holdings, Inc.",
+        "domain": null,
+        "signal_id": "emergency_purchases_expediting",
+        "strength": "High",
+        "match_type": "direct",
+        "evidence_quote": "increase in costs of these materials due to: the impact of tariffs, use of alternate suppliers, higher freight costs, increased lead times, and expedited shipping.",
+        "source_type": "sec_filing",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909626000023/thr-20251231.htm",
+        "published_at": "2026-02-05",
+        "confidence": 0.85,
+        "reason": "States \"expedited\" directly.",
+        "stockly_alignment": [
+          "Shortage Alerts"
+        ]
+      }
+    ]
+  }
+]

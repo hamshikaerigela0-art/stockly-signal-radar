@@ -1,0 +1,35 @@
+# Scoring and tiers. Edit the numbers here — no code change needed.
+
+strength_weights:
+  Very high: 5
+  High: 4
+  Medium-high: 3
+  Conditional: 1
+  Low: 0.5
+
+recency:
+  half_life_days: 90          # evidence loses half its value every 90 days
+  undated_factor: 0.5         # evidence without a date counts half
+
+# Breadth: several DIFFERENT signals beat one signal repeated many times.
+repeat_bonus_per_extra_doc: 0.05   # same signal in another document adds only 5% ...
+repeat_bonus_cap: 0.15             # ... and never more than 15%
+breadth_bonus_per_extra_signal: 0.15   # +15% for each additional different signal
+breadth_bonus_cap: 0.6
+
+# Source diversity: the same signal confirmed by different source types (job posting AND 10-K)
+source_diversity_multiplier: 1.25
+
+tiers:
+  hot:
+    min_score: 8
+    # must have at least one of these strengths with this confidence (Conditional/Low alone can never be Hot)
+    needs_strength: [Very high, High]
+    min_confidence: 0.7
+  warm:
+    min_score: 4
+    needs_strength: [Very high, High]
+    min_confidence: 0.6
+  # everything else in the ICP = Watch
+
+only_icp: true   # rank only companies that pass the ICP filter

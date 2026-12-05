@@ -1,0 +1,102 @@
+# Ideal Customer Profile (ICP) and company-resolution settings.
+# Every setting is configurable. Defaults follow the task: manufacturing (NAICS 31-33), US, ~50-5,000 employees.
+
+icp:
+  countries: [US]
+  min_employees: 50
+  max_employees: 5000
+  allow_unknown_size: true      # free sources rarely give headcount; unknown size is kept but FLAGGED
+  require_manufacturing: true   # a company needs evidence it is a manufacturer (see below)
+
+# Evidence that a company is a manufacturer (NAICS 31-33). Any one is enough.
+manufacturing_evidence:
+  sec_sic_range: [2000, 3999]           # SEC SIC 2000-3999 = manufacturing
+  adzuna_categories: [manufacturing-jobs]
+  # words in the company's own job text that only make sense in a factory
+  text_terms:
+    - manufacturing facility
+    - manufacturing plant
+    - manufacturing environment
+    - production floor
+    - shop floor
+    - assembly line
+    - production line
+    - bill of materials
+    - MRP
+    - work orders
+    - machining
+    - fabrication
+  name_terms: [manufacturing, mfg, industries, plastics, metals, foods, aerospace, precision, fabrication, machine]
+
+# Clearly NOT manufacturers (checked on the company name).
+not_manufacturing_name_terms:
+  - hospital
+  - health system
+  - healthcare
+  - university
+  - college
+  - school
+  - bank
+  - credit union
+  - insurance
+  - county of
+  - city of
+  - state of
+  - restaurant
+  - hotel
+  - games
+
+# Staffing agencies: their postings are dropped, unless the text names the real employer.
+staffing:
+  known_agencies:
+    - aerotek
+    - adecco
+    - randstad
+    - kelly services
+    - manpower
+    - manpowergroup
+    - robert half
+    - insight global
+    - bcforward
+    - bc forward
+    - kforce
+    - tek systems
+    - teksystems
+    - express employment
+    - volt
+    - aston carter
+    - actalent
+    - spherion
+    - allegis
+    - apex systems
+    - beacon hill
+    - collabera
+    - yoh
+    - pds tech
+    - cybercoders
+    - jobot
+    - ledgent
+    - lucas group
+    - hire quest
+    - butler america
+    - pds defense
+    - remx
+    - omterra
+    - silver falls capital   # private-equity firm posting for its portfolio companies
+  name_terms: [staffing, recruiting, recruitment, talent solutions, workforce solutions, personnel, employment services, search group, headhunter]
+  # Names that hide the employer
+  anonymous_names: [confidential, company confidential, undisclosed, private company, stealth, aluminum product manufacturer]
+
+# Name variants: these words are removed or expanded before comparing names.
+names:
+  expand:
+    mfg: manufacturing
+    mfr: manufacturing
+    intl: international
+    tech: technologies
+    technology: technologies
+    co: company
+    corp: corporation
+    "&": and
+  drop_words: [inc, incorporated, llc, ltd, limited, corporation, company, co, corp, plc, lp, llp, holdings, the, usa]
+  fuzzy_threshold: 0.92   # 0-1 similarity needed to merge two names
