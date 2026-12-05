@@ -44,8 +44,11 @@ scoring, cost per 100 docs, limitations and terms of use), demo video.
   `app/detect/` (signals, text_units, keyword, llm, patterns, pipeline), `scripts/detect.py`.
   Run: `python -m scripts.detect --no-llm` (free) or `python -m scripts.detect` (needs LLM key in .env).
   Output: `data/matches/latest.jsonl`. LLM answers cached in `data/cache/llm/`.
-- Step 2 LLM: free Gemini (gemini-2.5-flash) via LLM_PROVIDER=gemini + GEMINI_API_KEY in .env;
-  groq also supported. 7 s gap between calls (free tier). Max 200 docs per run.
+- Step 2 LLM: free Gemini (model name in `config/detection.yaml`, now gemini-3.5-flash-lite) via
+  LLM_PROVIDER=gemini + GEMINI_API_KEY in .env; groq also supported. 7 s gap between calls (free tier).
+  Max 200 docs per run.
+- Step 2 false-positive guards (config only): `exclude_doc_context` per signal (whole-document exclusion),
+  `hypothetical_markers` / `realized_markers` in detection.yaml (SEC "could/may" risk wording is not real pain).
 - Step 3 code added: `config/icp.yaml` (ICP, staffing, name rules), `config/firmographics.yaml` (manual facts),
   `app/resolve/` (names, staffing, domains, icp, resolver), `scripts/resolve.py`.
   Run: `python -m scripts.resolve` -> `data/resolved/companies.jsonl` + `data/resolved/matches.jsonl`.
@@ -58,4 +61,10 @@ scoring, cost per 100 docs, limitations and terms of use), demo video.
   `config/handoff.yaml` (persona + pitch per signal), `app/api/main.py` (FastAPI), `ui/app.py` (Streamlit),
   `scripts/run.py` (whole pipeline). Exports in `data/exports/` (companies.csv, evidence.csv, companies.json).
   Start API: `uvicorn app.api.main:app --reload`. Start UI: `streamlit run ui/app.py`.
-- Next: real full run, check 25+ ICP companies with Very high/High signal, then Step 7 evaluation + README.
+- DONE: real full run (568 docs -> 47 companies: Hot 4, Warm 4, Watch 39; 39 with a Very high/High signal).
+- DONE: Step 7 evaluation in `eval/` (46 labeled docs, 36 negatives; direct P 0.60 / R 0.82; indirect 0 / 0;
+  report in `eval/EVALUATION.md`), `README.md`, `docs/CODE_WALKTHROUGH.md` (Parts 0-1 written; Parts 2-5 pending).
+- Git: repo committed locally (`data/exports/` is un-ignored on purpose). Remote origin is on GitHub;
+  the push needs the user to sign in (Claude cannot). git is at `C:\Program Files\Git\cmd\git.exe` (not on PATH).
+- Next: push to GitHub, optional domains/headcounts in `config/firmographics.yaml` (only 2 of 47 have a domain,
+  42 have unknown size), demo video, email to Analytos with Drive links.
